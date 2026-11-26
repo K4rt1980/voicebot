@@ -496,6 +496,16 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
 .spec-grid ul b{color:var(--inchiostro)}
 .spec-grid h3{font-size:20px;margin-bottom:10px}
 td.mono,.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12px}
+.bars{display:flex;align-items:flex-end;gap:6px;height:110px;padding-top:8px;border-bottom:1px solid var(--linea)}
+.bars div{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;justify-content:flex-end;font-size:9.5px;font-weight:700;color:var(--ink-3)}
+.bars i{display:block;width:100%;border-radius:6px 6px 2px 2px;background:var(--pino-soft)}
+.bars i.s{background:var(--pino)}
+.split{display:flex;height:12px;border-radius:6px;overflow:hidden}
+.legend2{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--ink-2)}
+.legend2 i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:4px}
+.stepper{display:flex;align-items:center;justify-content:space-between;background:var(--bianco);border:1.5px solid var(--linea);border-radius:var(--r-pill);padding:5px}
+.stepper button{width:38px;height:38px;border-radius:50%;border:0;background:var(--pino-soft);color:var(--pino);font-size:20px;font-weight:800}
+.stepper b{font-size:18px;font-variant-numeric:tabular-nums}
 /* Token più editoriali */
 .swatch i{height:72px;border-radius:16px}
 .sw-row .swatch:first-child{grid-column:span 2}
@@ -775,6 +785,24 @@ td.mono,.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-s
         <p class="small" style="text-align:center">Ricevuta via email · fattura dal profilo</p>
       </div>
     </div></div><p class="cap"><span class="n">1.2</span><b>Ricarica</b>Tre tagli con equivalente in minuti, prezzi unitari dichiarati.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="">
+      <div class="body"><p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Credito</p>
+        <p class="t1">Fatture</p>
+        <div style="background:var(--bianco);border:1px solid var(--linea);border-radius:16px;padding:12px;display:grid;gap:2px">
+          <div class="kv" style="padding-top:0"><span>Intestate a</span><b>Nova di Giulia Marino</b></div>
+          <div class="kv"><span>P.IVA</span><b>05812340657</b></div>
+          <div class="kv" style="border:0;padding-bottom:0"><span>Invio</span><b>SDI M5UXCR1</b></div>
+        </div>
+        <p class="link" style="text-align:left">Modifica dati di fatturazione</p>
+        <div class="list">
+          <div class="li"><div class="tx"><b>N. 2026/1184 · 23 nov</b><span>Ricarica € 30,00 · inviata allo SDI</span></div><button class="btn sm soft">PDF</button></div>
+          <div class="li"><div class="tx"><b>N. 2026/1102 · 1 nov</b><span>Numero di Sara · novembre · € 2,00</span></div><button class="btn sm soft">PDF</button></div>
+          <div class="li"><div class="tx"><b>N. 2026/0987 · 14 ott</b><span>Ricarica € 50,00 · inviata allo SDI</span></div><button class="btn sm soft">PDF</button></div>
+        </div>
+        <div class="note"><svg class="i"><use href="#i-info"/></svg><span>Ogni ricarica genera la fattura elettronica e la invia al tuo cassetto fiscale. Le ricevi anche via email.</span></div>
+        <button class="btn ghost sm" style="width:100%">Scarica tutto il 2026 (ZIP)</button></div>
+    </div></div><p class="cap"><span class="n">1.3</span><b>Fatture</b>Fattura elettronica per ogni ricarica, PDF singoli o tutto l'anno.</p></div>
+
   </div>
 </section>
 
@@ -941,7 +969,7 @@ td.mono,.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-s
 <!-- ================= 4 AGENDA ================= -->
 <section class="s" id="s4">
   <div class="s-head"><span class="s-num">4</span><div><p class="eyebrow">Agenda</p><h2>Agenda multi-operatore</h2><p>Orari per operatore, slot liberi tratteggiati e prenotabili con un tocco. Su desktop la griglia completa, su telefono la giornata di un operatore alla volta.</p>
-  <div class="rule"><svg class="i"><use href="#i-info"/></svg><span><b>In produzione:</b> sincronizzazione con Google Calendar e Booksy, così Sara non prenota mai sopra un impegno preso altrove.</span></div></div></div>
+  <div class="rule"><svg class="i"><use href="#i-info"/></svg><span><b>Calendari collegati (4.4):</b> Google Calendar, Booksy e gli altri. Sara non prenota mai sopra un impegno preso altrove, e i conflitti si risolvono in un tocco (4.5).</span></div></div></div>
 
   <div class="desk"><div class="desk-in">
     <div class="desk-top">
@@ -985,7 +1013,7 @@ td.mono,.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-s
           <div class="li"><span class="time">14:30</span><div class="tx"><b>Sofia Romano</b><span>Piega · 30 min</span></div><span class="src wa">da Sara</span></div>
           <div class="li"><span class="time">15:00</span><div class="tx"><b style="color:var(--ink-3)">Libero fino alle 16:30</b></div><button class="btn sm soft">+</button></div>
         </div>
-        <div class="note"><svg class="i"><use href="#i-agenda"/></svg><span>Presto: Google Calendar e Booksy collegati.</span></div>
+        <div class="note"><svg class="i"><use href="#i-agenda"/></svg><span>Collegati: Google Calendar · sincronizzato 1 min fa</span></div>
       </div>
     </div></div><p class="cap"><span class="n">4.2</span><b>Agenda telefono</b>Giorno e operatore in alto, slot liberi con "+".</p></div>
     <div class="shot"><div class="phone"><div class="screen" data-app="agenda">
@@ -1001,6 +1029,31 @@ td.mono,.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-s
         <button class="btn">Salva appuntamento</button>
       </div>
     </div></div><p class="cap"><span class="n">4.3</span><b>Aggiungi a mano</b>Cliente, servizio, orario. Sara pensa alla conferma.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="agenda">
+      <div class="body"><p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Agenda</p>
+        <p class="t1">Collega i tuoi calendari</p>
+        <p class="muted">Gli impegni presi altrove bloccano lo slot. Le prenotazioni di Sara compaiono anche lì.</p>
+        <div class="opt on"><div class="ic"><svg class="i"><use href="#i-agenda"/></svg></div><div class="tx"><b>Google Calendar</b><span>giulia.marino@gmail.com · 2 calendari</span></div><span class="src" style="margin-left:auto">Collegato</span></div>
+        <div class="opt"><div class="ic"><svg class="i"><use href="#i-scissors"/></svg></div><div class="tx"><b>Booksy</b><span>Sincronizza agenda e clienti</span></div><span class="src am" style="margin-left:auto">Collega</span></div>
+        <div class="opt"><div class="ic"><svg class="i"><use href="#i-scissors"/></svg></div><div class="tx"><b>Fresha · Treatwell</b></div><span class="src am" style="margin-left:auto">Collega</span></div>
+        <div class="opt"><div class="ic"><svg class="i"><use href="#i-agenda"/></svg></div><div class="tx"><b>Outlook · iCloud</b></div><span class="src am" style="margin-left:auto">Collega</span></div>
+        <div class="field"><label>Quale calendario per chi</label>
+          <div class="kv"><span>Giulia</span><b>Salone · lavoro</b></div>
+          <div class="kv"><span>Marco, Elena</span><b>Solo agenda di Sara</b></div></div>
+        <p class="small">Ultima sincronizzazione: 1 minuto fa</p></div>
+    </div></div><p class="cap"><span class="n">4.4</span><b>Collega calendari</b>Google, Booksy, Fresha, Treatwell, Outlook. Calendario per operatore.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="agenda">
+      <div class="body"><p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Agenda</p>
+        <p class="t1">Due impegni alla stessa ora</p>
+        <div class="alert red"><svg class="i"><use href="#i-alert"/></svg><div class="tx"><b>Venerdì 27 · 16:00 · Giulia</b>"Commercialista" su Google Calendar si sovrappone a Rosa Califano · Taglio donna.</div></div>
+        <p class="t2">Cosa facciamo?</p>
+        <div class="opt on"><div class="ic"><svg class="i"><use href="#i-wa"/></svg></div><div class="tx"><b>Sposta Rosa con Sara</b><span>Sara le propone 16:45 o sabato 10:00 su WhatsApp</span></div><span class="radio on"></span></div>
+        <div class="opt"><div class="ic"><svg class="i"><use href="#i-clienti"/></svg></div><div class="tx"><b>Passa Rosa a Elena</b><span>Elena è libera alle 16:00</span></div><span class="radio"></span></div>
+        <div class="opt"><div class="ic"><svg class="i"><use href="#i-check"/></svg></div><div class="tx"><b>Va bene così</b><span>Sposto io l'impegno su Google</span></div><span class="radio"></span></div>
+        <div class="spacer"></div>
+        <button class="btn">Conferma</button></div>
+    </div></div><p class="cap"><span class="n">4.5</span><b>Conflitto di calendario</b>Un impegno esterno sopra un appuntamento: tre soluzioni, Sara avvisa il cliente.</p></div>
+
   </div>
 </section>
 
@@ -1808,6 +1861,50 @@ td.mono,.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-s
         <button class="btn">Usa un'altra carta</button>
         <p class="link">Paga con Satispay</p></div>
     </div></div><p class="cap"><span class="n">13.13</span><b>Pagamento rifiutato</b>Causa probabile, cosa succede a Sara, due alternative.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="oggi">
+      <div class="body">
+        <div class="seg"><span>Settimana</span><span class="on">Mese</span><span>Anno</span></div>
+        <p class="t1">Novembre</p>
+        <p class="lbl">Contatti al giorno · Sara in verde</p>
+        <div class="bars"><div><i style="height:20%"></i>Lu</div><div><i class="s" style="height:62%"></i>Ma</div><div><i class="s" style="height:70%"></i>Me</div><div><i class="s" style="height:66%"></i>Gi</div><div><i class="s" style="height:92%"></i>Ve</div><div><i class="s" style="height:100%"></i>Sa</div><div><i style="height:8%"></i>Do</div></div>
+        <p class="lbl">Da dove arrivano</p>
+        <div class="split"><span style="flex:46;background:var(--pino)"></span><span style="flex:38;background:var(--wa)"></span><span style="flex:16;background:var(--ambra)"></span></div>
+        <div class="legend2"><span><i style="background:var(--pino)"></i>Telefono 46%</span><span><i style="background:var(--wa)"></i>WhatsApp 38%</span><span><i style="background:var(--ambra)"></i>Sito 16%</span></div>
+        <div>
+          <div class="kv"><span>Servizio più prenotato</span><b>Piega · 64</b></div>
+          <div class="kv"><span>Ora di punta</span><b>Sabato 9–11</b></div>
+          <div class="kv"><span>Prenotazioni fatte da Sara</span><b>71%</b></div>
+          <div class="kv"><span>No-show</span><b>2,1% · era 7%</b></div>
+        </div></div>
+    </div></div><p class="cap"><span class="n">13.14</span><b>Statistiche</b>Mese per giorno, canali, servizi, ore di punta, no-show prima e dopo Sara.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="wizard" data-step="4">
+      <div class="body">
+        <p class="t1">Tavoli e coperti</p>
+        <div class="list">
+          <div class="li"><div class="tx"><b>Sala interna</b><span>10 tavoli</span></div><b>40 coperti</b></div>
+          <div class="li"><div class="tx"><b>Dehors</b><span>Da aprile a ottobre</span></div><b>20 coperti</b></div>
+        </div>
+        <p class="link" style="text-align:left">+ Aggiungi sala</p>
+        <div class="field"><label>Turni di cena</label><div class="chips"><span class="chip on">19:30</span><span class="chip on">21:30</span><span class="chip">Orario libero</span></div></div>
+        <div class="field"><label>Un tavolo resta occupato</label><div class="seg"><span>1 h 30</span><span class="on">1 h 45</span><span>2 h</span></div></div>
+        <div class="row-sw"><div class="tx"><b>Gruppi oltre 8 persone</b><span>Sara li passa a te</span></div><button class="sw" role="switch" aria-checked="true" aria-label="Gruppi"></button></div>
+        <div class="row-sw"><div class="tx"><b>Chiedi allergie e intolleranze</b></div><button class="sw" role="switch" aria-checked="true" aria-label="Allergie"></button></div>
+        <div class="spacer"></div>
+        <button class="btn">Avanti</button></div>
+    </div></div><p class="cap"><span class="n">13.15</span><b>Setup ristorante</b>Il passo 4 per un ristorante: sale, coperti, turni, durata del tavolo, gruppi.</p></div>
+    <div class="shot"><div class="phone"><div class="screen">
+      <div class="notch"><span>9:41</span><i></i><span>5G</span></div>
+      <div class="urlbar"><svg class="i" style="width:12px;height:12px"><use href="#i-lock"/></svg>prenota.sara.app/da-peppe</div>
+      <div class="body">
+        <div class="bk-head"><div class="bk-logo">P</div><div><p class="t2">Trattoria Da Peppe</p><p class="small">Lungomare Trieste 12, Salerno · ★ 4,6</p></div></div>
+        <div class="field"><label>Quante persone?</label><div class="stepper"><button aria-label="Meno">−</button><b>4 persone</b><button aria-label="Più">+</button></div></div>
+        <div class="days"><span>GIO<b>26</b></span><span class="on">VEN<b>27</b></span><span>SAB<b>28</b></span><span>DOM<b>29</b></span></div>
+        <div class="field"><label>Turno</label><div class="slots" style="grid-template-columns:1fr 1fr"><span class="on">19:30</span><span>21:30</span></div></div>
+        <div class="field"><label>Dove</label><div class="seg"><span class="on">Sala</span><span>Dehors</span><span>Indifferente</span></div></div>
+        <div class="field"><label>Allergie o richieste</label><div class="input area" style="min-height:44px">Un celiaco, un seggiolone</div></div>
+        <button class="btn cta">Prenota il tavolo</button>
+        <p class="small" style="text-align:center">Oltre 8 persone? Ti richiamiamo noi.</p></div>
+    </div></div><p class="cap"><span class="n">13.16</span><b>Prenotazione ristorante</b>Persone, giorno, turno, sala o dehors, allergie. Gruppi grandi passano al titolare.</p></div>
   </div>
   <h3 class="sub-h">Tablet alla reception <small>iPad orizzontale, sempre acceso al bancone</small></h3>
   <div class="tab-wrap"><div class="tablet"><div class="tab-in">
@@ -1850,7 +1947,7 @@ td.mono,.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-s
       </div>
     </div>
   </div></div></div>
-  <p class="cap" style="margin-top:12px"><span class="n">13.14</span><b>Reception</b>Agenda del giorno, arrivi con un tocco, Sara in diretta con "Prendi la chiamata" per trasferire a chi è al bancone.</p>
+  <p class="cap" style="margin-top:12px"><span class="n">13.17</span><b>Reception</b>Agenda del giorno, arrivi con un tocco, Sara in diretta con "Prendi la chiamata" per trasferire a chi è al bancone.</p>
 </section>
 
 <!-- ================= SPECIFICHE ================= -->
@@ -1926,7 +2023,7 @@ module.exports = {
   <h3 class="sub-h">Componenti</h3>
   <div class="tbl-wrap"><table><thead><tr><th>Componente</th><th>Varianti</th><th>Stati</th><th>Regole</th></tr></thead><tbody><tr><td><b>Bottone</b></td><td>primario pino · <b>CTA ambra</b> · ghost · soft · danger · sm</td><td>default, premuto (scala .98), disabilitato (40%), caricamento (spinner + testo)</td><td>Sempre pill. Etichetta = verbo. Una sola CTA ambra per schermata, in basso.</td></tr><tr><td><b>Switch</b></td><td>normale 50×30 · grande 58×34</td><td>on, off, disabilitato</td><td>Mai checkbox per impostazioni immediate. Salva subito, senza "Salva".</td></tr><tr><td><b>Checkbox</b></td><td>—</td><td>spuntato, vuoto, errore</td><td>Solo per consensi e conferme. Mai pre-spuntata per marketing.</td></tr><tr><td><b>Campo</b></td><td>testo · area · con icona · bloccato (lucchetto)</td><td>default, focus (anello pino), errore (rosso + messaggio sotto)</td><td>Etichetta sopra, sempre visibile. Esempio corretto nel messaggio d'errore.</td></tr><tr><td><b>Chip</b></td><td>filtro · selezione · canale WA</td><td>on, off</td><td>Su più righe, mai scroll orizzontale nascosto.</td></tr><tr><td><b>Segmented</b></td><td>2–4 opzioni</td><td>selezionato</td><td>Per scelte esclusive brevi (anticipo, tono, turno).</td></tr><tr><td><b>Opzione</b></td><td>con icona · con radio</td><td>selezionata (bordo pino + alone)</td><td>Per le scelte importanti a schermo intero (canali, metodo).</td></tr><tr><td><b>Avviso</b></td><td>ambra "serve te" · rosso errore · verde fatto</td><td>—</td><td>Titolo = cosa. Testo = perché. Azione opzionale a capo.</td></tr><tr><td><b>Riga lista</b></td><td>orario · avatar · etichetta</td><td>premuta</td><td>Divisori, non card. Testo troncato con puntini su una riga.</td></tr><tr><td><b>OTP</b></td><td>6 celle</td><td>vuota, piena, errore</td><td>Incolla da SMS; autoavanzamento; "rinvia" a tempo.</td></tr><tr><td><b>Bolla chat</b></td><td>cliente · Sara (pino) · titolare (ambra-soft)</td><td>—</td><td>L'autore si capisce dal colore senza leggere.</td></tr><tr><td><b>Header app</b></td><td>—</td><td>Online / Pausa / credito basso</td><td>Sempre: Sara · attività · stato · credito · avatar. Stato tocca = pausa.</td></tr><tr><td><b>Barra in basso</b></td><td>6 voci</td><td>attiva (pillola pino-soft)</td><td>Oggi · Agenda · Inbox · Clienti · Canali · Sara. Etichette sempre visibili.</td></tr></tbody></table></div>
   <h3 class="sub-h">Route</h3>
-  <div class="tbl-wrap"><table><thead><tr><th>Route</th><th>Schermata</th><th>Ref.</th></tr></thead><tbody><tr><td><span class="mono">/accedi</span></td><td>Login Google o email</td><td>0.1</td></tr><tr><td><span class="mono">/accedi/controlla</span></td><td>Link inviato</td><td>0.2</td></tr><tr><td><span class="mono">/benvenuto</span></td><td>Primo accesso e consensi</td><td>0.3</td></tr><tr><td><span class="mono">/setup/1 … /setup/6</span></td><td>Wizard</td><td>2.1–2.6</td></tr><tr><td><span class="mono">/setup/pronta</span></td><td>Sara è pronta + Prova Sara</td><td>2.7, 13.2</td></tr><tr><td><span class="mono">/oggi</span></td><td>Home</td><td>3</td></tr><tr><td><span class="mono">/oggi/settimana</span></td><td>Riepilogo settimanale</td><td>13.11</td></tr><tr><td><span class="mono">/agenda · /agenda/nuovo · /agenda/chiusure · /agenda/attesa</span></td><td>Agenda, nuovo, ferie, lista d'attesa</td><td>4, 13.5, 13.6</td></tr><tr><td><span class="mono">/inbox · /inbox/:id</span></td><td>Lista, conversazione, chiamata, richiamo</td><td>5</td></tr><tr><td><span class="mono">/clienti · /clienti/importa · /clienti/:id · /clienti/:id/memoria</span></td><td>Rubrica, import, scheda, memoria</td><td>6</td></tr><tr><td><span class="mono">/canali · /canali/whatsapp/* · /canali/telefono/* · /canali/sito</span></td><td>Canali e flussi</td><td>7</td></tr><tr><td><span class="mono">/sara · /sara/presentazione · /sara/da-imparare · /sara/servizi/:id</span></td><td>Personalità, saluto, domande, servizi</td><td>8, 13.1, 13.4</td></tr><tr><td><span class="mono">/messaggi · /messaggi/campagna</span></td><td>Promemoria, campagna</td><td>9</td></tr><tr><td><span class="mono">/profilo · /profilo/credito · /profilo/team · /profilo/notifiche · /profilo/privacy</span></td><td>Profilo e impostazioni</td><td>1, 12, 13.8, 13.9</td></tr><tr><td><span class="mono">/p/:slug · /p/:slug/privacy</span></td><td>Pagina pubblica di prenotazione e informativa (senza login)</td><td>10, 12.2</td></tr></tbody></table></div>
+  <div class="tbl-wrap"><table><thead><tr><th>Route</th><th>Schermata</th><th>Ref.</th></tr></thead><tbody><tr><td><span class="mono">/accedi</span></td><td>Login Google o email</td><td>0.1</td></tr><tr><td><span class="mono">/accedi/controlla</span></td><td>Link inviato</td><td>0.2</td></tr><tr><td><span class="mono">/benvenuto</span></td><td>Primo accesso e consensi</td><td>0.3</td></tr><tr><td><span class="mono">/setup/1 … /setup/6</span></td><td>Wizard</td><td>2.1–2.6</td></tr><tr><td><span class="mono">/setup/pronta</span></td><td>Sara è pronta + Prova Sara</td><td>2.7, 13.2</td></tr><tr><td><span class="mono">/oggi</span></td><td>Home</td><td>3</td></tr><tr><td><span class="mono">/oggi/settimana · /oggi/statistiche</span></td><td>Riepilogo settimanale, statistiche</td><td>13.11, 13.14</td></tr><tr><td><span class="mono">/agenda · /agenda/nuovo · /agenda/calendari · /agenda/chiusure · /agenda/attesa</span></td><td>Agenda, nuovo, calendari collegati, ferie, lista d'attesa</td><td>4, 13.5, 13.6</td></tr><tr><td><span class="mono">/inbox · /inbox/:id</span></td><td>Lista, conversazione, chiamata, richiamo</td><td>5</td></tr><tr><td><span class="mono">/clienti · /clienti/importa · /clienti/:id · /clienti/:id/memoria</span></td><td>Rubrica, import, scheda, memoria</td><td>6</td></tr><tr><td><span class="mono">/canali · /canali/whatsapp/* · /canali/telefono/* · /canali/sito</span></td><td>Canali e flussi</td><td>7</td></tr><tr><td><span class="mono">/sara · /sara/presentazione · /sara/da-imparare · /sara/servizi/:id</span></td><td>Personalità, saluto, domande, servizi</td><td>8, 13.1, 13.4</td></tr><tr><td><span class="mono">/messaggi · /messaggi/campagna</span></td><td>Promemoria, campagna</td><td>9</td></tr><tr><td><span class="mono">/profilo · /profilo/credito · /profilo/fatture · /profilo/team · /profilo/notifiche · /profilo/privacy</span></td><td>Profilo e impostazioni</td><td>1, 12, 13.8, 13.9</td></tr><tr><td><span class="mono">/p/:slug · /p/:slug/privacy</span></td><td>Pagina pubblica di prenotazione e informativa (senza login)</td><td>10, 12.2</td></tr></tbody></table></div>
   <h3 class="sub-h">Modello dati</h3>
   <div class="tbl-wrap"><table><thead><tr><th>Entità</th><th>Campi principali</th><th>Note</th></tr></thead><tbody><tr><td><b>Attività</b></td><td>nome, tipo (salone · studio · ristorante · negozio), indirizzo, orari, chiusure[], ragione sociale, P.IVA, SDI, slug</td><td>Una Sara per attività.</td></tr><tr><td><b>Persona del team</b></td><td>nome, ruolo (titolare · collaboratore), servizi[], orari, assenze[], permessi</td><td>Accesso via invito.</td></tr><tr><td><b>Servizio</b></td><td>nome, prezzo, fasi[{durata, occupato: sì/no}], risorse[], pausa dopo, operatori[]</td><td>Le fasi generano gli slot liberi durante la posa.</td></tr><tr><td><b>Appuntamento</b></td><td>cliente, operatore, servizio, inizio, fine, stato (confermato · da confermare · arrivato · no-show · annullato), origine (Sara · manuale · pagina), canale</td><td>Blocco dello slot durante la prenotazione.</td></tr><tr><td><b>Cliente</b></td><td>nome, cognome, telefono E.164, email, note, preferenze, usa storico (sì/no), ultima visita, no-show</td><td>Unico per telefono dentro l'attività.</td></tr><tr><td><b>Consenso</b></td><td>cliente, tipo (promemoria · offerte), valore, fonte, testo mostrato, data</td><td>Storico, mai sovrascritto.</td></tr><tr><td><b>Conversazione</b></td><td>cliente, canale (telefono · WhatsApp · sito), stato (Sara · titolare · risolta), passata a te alle, ripresa automatica</td><td>—</td></tr><tr><td><b>Messaggio</b></td><td>autore (cliente · Sara · titolare), testo, audio, trascrizione, durata, costo</td><td>Trascrizioni cancellate dopo 90 giorni.</td></tr><tr><td><b>Domanda senza risposta</b></td><td>testo, volte, ultima, risposta, stato</td><td>Risposta → informazione per Sara.</td></tr><tr><td><b>Canale</b></td><td>tipo, stato (attivo · da collegare · offline · spento), numero, modalità telefono (nuovo · mio · solo richiami)</td><td>—</td></tr><tr><td><b>Movimento di credito</b></td><td>tipo (ricarica · chiamata · messaggio · canone), importo €, quantità, data</td><td>Saldo = somma.</td></tr><tr><td><b>Campagna</b></td><td>segmento, destinatari, esclusi senza consenso, testo, canale, costo stimato, invio</td><td>—</td></tr></tbody></table></div>
   <h3 class="sub-h">Regole</h3>
@@ -1951,7 +2048,7 @@ module.exports = {
     </ul></div>
     <div><h3>Layout</h3><ul>
       <li><b>Telefono</b> (≤ 600 px): header + contenuto + barra in basso.</li>
-      <li><b>Tablet</b> (600–1100 px, orizzontale): tre colonne come in 13.14.</li>
+      <li><b>Tablet</b> (600–1100 px, orizzontale): tre colonne come in 13.17.</li>
       <li><b>Desktop</b> (≥ 1100 px): barra laterale come in 4.1, contenuto a griglia.</li>
       <li>Margini laterali 16 px; spaziatura 4 · 8 · 12 · 16 · 24 · 32.</li>
       <li>Contrasto AA su tutto il testo; etichette per lettori di schermo su icone e switch.</li>
@@ -1995,21 +2092,21 @@ module.exports = {
       <tr><td><b>Chiamata persa → richiamo</b></td><td><span class="p1">P1</span></td><td>Diffuso</td><td class="ok">Pronta (5.4)</td><td class="todo">Da collegare</td></tr>
       <tr><td><b>Promemoria e conferme WA/SMS</b></td><td><span class="p1">P1</span></td><td>Standard</td><td class="ok">Pronta (9)</td><td class="todo">Template da approvare</td></tr>
       <tr><td><b>Pagina booking pubblica</b></td><td><span class="p1">P1</span></td><td>Standard</td><td class="ok">Pronta (10)</td><td class="todo">Da collegare</td></tr>
-      <tr><td><b>Sync Google Calendar / Booksy</b></td><td><span class="p1">P1</span></td><td>Diffuso</td><td class="todo">Solo nota</td><td class="no">Non iniziato</td></tr>
+      <tr><td><b>Sync Google Calendar / Booksy</b></td><td><span class="p1">P1</span></td><td>Diffuso</td><td class="ok">Pronta (4.4, 4.5)</td><td class="no">Non iniziato</td></tr>
       <tr><td><b>Wallet prepagato con stime</b></td><td><span class="p2">P2</span></td><td>Raro</td><td class="ok">Pronta (1)</td><td class="todo">Da collegare</td></tr>
       <tr><td><b>Campagne "Scrivi ai clienti"</b></td><td><span class="p2">P2</span></td><td>Diffuso</td><td class="ok">Pronta (9.2)</td><td class="todo">Da collegare</td></tr>
-      <tr><td><b>Report e statistiche</b></td><td><span class="p2">P2</span></td><td>Diffuso</td><td class="todo">Solo riepilogo in Oggi</td><td class="no">Non iniziato</td></tr>
+      <tr><td><b>Report e statistiche</b></td><td><span class="p2">P2</span></td><td>Diffuso</td><td class="ok">Pronta (13.11, 13.14)</td><td class="no">Non iniziato</td></tr>
       <tr><td><b>Privacy: consensi, accordo dati, cancellazione</b></td><td><span class="p0">P0</span></td><td>Standard</td><td class="ok">Pronta (0.3, 2.6, 12)</td><td class="no">Non iniziato</td></tr>
       <tr><td><b>Memoria e riconoscimento clienti</b></td><td><span class="p1">P1</span></td><td>Parziale</td><td class="ok">Pronta (6.4, 6.5)</td><td class="todo">Da collegare</td></tr>
       <tr><td><b>Import clienti esistenti</b></td><td><span class="p1">P1</span></td><td>Standard</td><td class="ok">Pronta (6.3)</td><td class="no">Non iniziato</td></tr>
-      <tr><td><b>Fatturazione elettronica (SDI)</b></td><td><span class="p1">P1</span></td><td>Standard</td><td class="todo">Solo dati al passo 2.6</td><td class="no">Non iniziato</td></tr>
+      <tr><td><b>Fatturazione elettronica (SDI)</b></td><td><span class="p1">P1</span></td><td>Standard</td><td class="ok">Pronta (1.3, 2.6)</td><td class="no">Non iniziato</td></tr>
       <tr><td><b>Domande senza risposta, correggi Sara</b></td><td><span class="p1">P1</span></td><td>Raro</td><td class="ok">Pronta (13.1, 13.3)</td><td class="no">Non iniziato</td></tr>
       <tr><td><b>Tempi di posa e risorse</b></td><td><span class="p1">P1</span></td><td>Parziale</td><td class="ok">Pronta (13.4)</td><td class="no">Non iniziato</td></tr>
       <tr><td><b>Team e permessi</b></td><td><span class="p1">P1</span></td><td>Standard</td><td class="ok">Pronta (13.8)</td><td class="no">Non iniziato</td></tr>
-      <tr><td><b>Variante ristorante</b></td><td><span class="p1">P1</span></td><td>Standard</td><td class="todo">Una schermata (13.7)</td><td class="no">Non iniziato</td></tr>
+      <tr><td><b>Variante ristorante</b></td><td><span class="p1">P1</span></td><td>Standard</td><td class="ok">Pronta (13.7, 13.15, 13.16)</td><td class="no">Non iniziato</td></tr>
       <tr><td><b>Riepilogo settimanale in €</b></td><td><span class="p1">P1</span></td><td>Raro</td><td class="ok">Pronta (13.11)</td><td class="no">Non iniziato</td></tr>
       <tr><td><b>Lista d'attesa e no-show</b></td><td><span class="p2">P2</span></td><td>Diffuso</td><td class="ok">Pronta (13.6)</td><td class="no">Non iniziato</td></tr>
-      <tr><td><b>Tablet reception</b></td><td><span class="p2">P2</span></td><td>Raro</td><td class="ok">Pronta (13.14)</td><td class="no">Non iniziato</td></tr>
+      <tr><td><b>Tablet reception</b></td><td><span class="p2">P2</span></td><td>Raro</td><td class="ok">Pronta (13.17)</td><td class="no">Non iniziato</td></tr>
       <tr><td><b>Accesso con Google</b></td><td><span class="p2">P2</span></td><td>Standard</td><td class="ok">Pronta (0.1)</td><td class="todo">Da collegare</td></tr>
       <tr><td><b>Italiano nativo, prefissi e operatori IT</b></td><td><span class="dx">Differenza</span></td><td>Raro</td><td class="ok">Pronta</td><td class="todo">Voce da tarare</td></tr>
       <tr><td><b>WhatsApp-first</b></td><td><span class="dx">Differenza</span></td><td>Parziale</td><td class="ok">Pronta (7)</td><td class="todo">Da collegare</td></tr>
@@ -2023,7 +2120,7 @@ module.exports = {
   <div>
     <p class="eyebrow" style="color:#F7C98A">Checkpoint · 26 novembre 2026</p>
     <h2>UI completa da mostrare;<br><em>backend ancora da collegare.</em></h2>
-    <p>Tutte le schermate del percorso titolare e cliente sono disegnate con copy reale: 14 aree, oltre 65 schermate, più le specifiche per lo sviluppo, stati di errore inclusi. Prossimo passo: collegare i tre P0 al motore esistente.</p>
+    <p>Tutte le schermate del percorso titolare e cliente sono disegnate con copy reale: 14 aree, oltre 70 schermate, più le specifiche per lo sviluppo, stati di errore inclusi. Prossimo passo: collegare i tre P0 al motore esistente.</p>
   </div>
   <ul>
     <li><span class="k y">UI</span><span><b>Login, wizard, Oggi, Agenda, Inbox, Clienti</b> · pronte</span></li>
@@ -2031,6 +2128,7 @@ module.exports = {
     <li><span class="k y">UI</span><span><b>Sara, Messaggi, Booking, Credito</b> · pronte</span></li>
     <li><span class="k y">UI</span><span><b>Google, privacy, consensi, memoria clienti</b> · pronte</span></li>
     <li><span class="k y">UI</span><span><b>Sara impara, tempi di posa, team, notifiche, tablet</b> · pronte</span></li>
+    <li><span class="k y">UI</span><span><b>Calendari collegati, fatture, statistiche, ristorante</b> · pronte: la colonna UI dei gap è tutta chiusa</span></li>
     <li><span class="k y">Spec</span><span><b>Token, componenti, route, modello dati</b> · pronte per Cursor</span></li>
     <li><span class="k n">Da fare</span><span><b>Agenda e Inbox su dati reali</b> · P0</span></li>
     <li><span class="k n">Da fare</span><span><b>Registro consensi e cancellazione</b> · P0, con verifica legale</span></li>
