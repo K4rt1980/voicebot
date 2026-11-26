@@ -423,6 +423,27 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
 .pin,.feat li i{width:24px;height:24px;border-radius:50%;background:var(--ambra);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;font-style:normal;font-variant-numeric:tabular-nums}
 .pin{position:absolute;z-index:8;transform:translate(-50%,-50%);box-shadow:0 0 0 4px rgba(217,119,6,.22),0 2px 6px rgba(20,36,31,.25)}
 
+/* Checkbox, Google, documento */
+.cb{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;line-height:1.4;color:var(--ink-2)}
+.cb .box{width:22px;height:22px;border-radius:7px;border:2px solid #B9CCC1;background:var(--bianco);flex:none;display:grid;place-items:center;color:transparent;cursor:pointer}
+.cb .box.on{background:var(--pino);border-color:var(--pino);color:var(--foam)}
+.cb .box svg.i{width:14px;height:14px;stroke-width:3}
+.cb b{color:var(--inchiostro)}
+.lk{color:var(--pino);text-decoration:underline;text-underline-offset:2px}
+.btn.gbtn{background:var(--bianco);color:var(--inchiostro);border:1.5px solid var(--linea)}
+.or{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:700;color:var(--ink-3)}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--linea)}
+.doc{background:var(--bianco);border:1px solid var(--linea);border-radius:14px;padding:12px;display:grid;gap:8px;font-size:11.5px;color:var(--ink-2);line-height:1.4}
+.doc b{display:block;color:var(--inchiostro);font-size:12px}
+.locked{display:flex;gap:6px;align-items:flex-start;background:var(--pino-tint);border-radius:10px;padding:7px 9px;font-size:12px;color:var(--ink-2)}
+.locked svg.i{width:13px;height:13px;color:var(--pino);margin-top:2px}
+.kv{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--linea);font-size:12.5px}
+.kv span{color:var(--ink-3)}.kv b{text-align:right}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px 32px;margin-bottom:44px}
+.roles div{border-top:2px solid var(--pino);padding-top:12px}
+.roles .who{font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--ambra-ink)}
+.roles h3{font-size:21px;margin:4px 0 6px}
+.roles p{font-size:14px;color:var(--ink-2)}
 /* Token più editoriali */
 .swatch i{height:72px;border-radius:16px}
 .sw-row .swatch:first-child{grid-column:span 2}
@@ -479,7 +500,7 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
         <div class="body wa-bg">
           <span class="sys">Oggi</span>
           <div class="bub me" style="background:#D8F2DF">Ciao, avete posto sabato per una piega?<small>18:02</small></div>
-          <div class="bub in">Ciao! Sono Sara del Salone Nova. Sabato ho le 10:30 con Elena o le 16:00 con Giulia. Quale preferisci?<small>18:02</small></div>
+          <div class="bub in">Ciao! Sono Sara, l'assistente virtuale del Salone Nova. Sabato ho le 10:30 con Elena o le 16:00 con Giulia. Quale preferisci?<small>18:02</small></div>
           <div class="bub me" style="background:#D8F2DF">10:30 perfetto 🙏<small>18:03</small></div>
           <div class="bub in">Fatto ✓ Sabato 28 alle 10:30 con Elena. Ti ricordo tutto venerdì.<small>18:03</small></div>
         </div>
@@ -521,7 +542,7 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
 <nav class="topbar" aria-label="Indice">
   <span class="wm">Sara</span>
   <div class="tb">
-    <a href="#token">Token</a><a href="#mappa">Percorso</a><a href="#s0">0 Login</a><a href="#s1">1 Credito</a><a href="#s2">2 Wizard</a><a href="#s3">3 Oggi</a><a href="#s4">4 Agenda</a><a href="#s5">5 Inbox</a><a href="#s6">6 Clienti</a><a href="#s7">7 Canali</a><a href="#s8">8 Sara</a><a href="#s9">9 Messaggi</a><a href="#s10">10 Booking</a><a href="#s11">11 Stati</a><a href="#motore">Motore</a><a href="#gap">Gap</a><a href="#checkpoint">Checkpoint</a>
+    <a href="#token">Token</a><a href="#mappa">Percorso</a><a href="#s0">0 Login</a><a href="#s1">1 Credito</a><a href="#s2">2 Wizard</a><a href="#s3">3 Oggi</a><a href="#s4">4 Agenda</a><a href="#s5">5 Inbox</a><a href="#s6">6 Clienti</a><a href="#s7">7 Canali</a><a href="#s8">8 Sara</a><a href="#s9">9 Messaggi</a><a href="#s10">10 Booking</a><a href="#s11">11 Stati</a><a href="#s12">12 Privacy</a><a href="#motore">Motore</a><a href="#gap">Gap</a><a href="#checkpoint">Checkpoint</a>
   </div>
 </nav>
 
@@ -573,6 +594,8 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
     <div><h3>Senza WhatsApp Business</h3><p>Tre strade chiare: lo attivi ora con la guida, usi un numero nuovo di Sara, oppure salti e lo colleghi dopo.</p></div>
     <div><h3>Credito sempre visibile</h3><p>Il saldo è nell'header di ogni schermata. Ogni azione che consuma credito mostra prima la stima.</p></div>
     <div><h3>Il motore resta dietro</h3><p>Fornitori voce, modelli e API non compaiono mai. L'utente vede Online, Pausa, Collegato. <a href="#motore" style="color:var(--pino);font-weight:700">Vedi la mappa</a>.</p></div>
+    <div><h3>Sara riconosce i clienti</h3><p>Dal numero sa chi chiama, cosa prenota di solito e con chi. Il titolare vede tutto ciò che Sara ricorda e può cancellarlo.</p></div>
+    <div><h3>Privacy per costruzione</h3><p>I dati dei clienti sono del locale. Sara si presenta come assistente virtuale e manda offerte solo a chi ha detto sì.</p></div>
   </div>
 </section>
 
@@ -583,9 +606,10 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
     <div class="lane"><h3>Prima volta<small>~6 minuti, dal telefono</small></h3>
       <ol class="steps">
         <li><a href="#s0"><i>0</i>Login</a><span class="ar">→</span></li>
-        <li><a href="#s2"><i>2</i>Wizard 5 passi</a><span class="ar">→</span></li>
+        <li><a href="#s2"><i>2</i>Wizard 6 passi</a><span class="ar">→</span></li>
         <li><a href="#s2" class="cta"><i>✓</i>Sara è pronta</a><span class="ar">→</span></li>
         <li><a href="#s7"><i>7</i>Collega canali</a><span class="ar">→</span></li>
+        <li><a href="#s6"><i>6</i>Importa clienti</a><span class="ar">→</span></li>
         <li><a href="#s1"><i>1</i>Prima ricarica</a></li>
       </ol></div>
     <div class="lane"><h3>Ogni giorno<small>il titolare</small></h3>
@@ -600,7 +624,8 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
       <ol class="steps">
         <li><a href="#s8"><i>8</i>Sara</a><span class="ar">·</span></li>
         <li><a href="#s1"><i>1</i>Profilo e credito</a><span class="ar">·</span></li>
-        <li><a href="#s11"><i>11</i>Stati e errori</a></li>
+        <li><a href="#s11"><i>11</i>Stati e errori</a><span class="ar">·</span></li>
+        <li><a href="#s12"><i>12</i>Privacy e dati</a></li>
       </ol></div>
     <div class="lane"><h3>Il cliente finale<small>senza app</small></h3>
       <ol class="steps">
@@ -613,20 +638,21 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
 
 <!-- ================= 0 LOGIN ================= -->
 <section class="s" id="s0">
-  <div class="s-head"><span class="s-num">0</span><div><p class="eyebrow">Accesso</p><h2>Login con link via email</h2><p>Niente password. Un campo, un bottone. Il brand Sara è protagonista fin dal primo secondo.</p></div></div>
+  <div class="s-head"><span class="s-num">0</span><div><p class="eyebrow">Accesso</p><h2>Accedi con Google o con un link</h2><p>Niente password. Google in un tocco, oppure un link via email. Al primo accesso: termini obbligatori e newsletter facoltativa, separati.</p></div></div>
   <div class="row">
     <div class="shot"><div class="phone"><div class="screen" data-app="none">
       <div class="body" style="padding:28px 22px 24px;gap:16px">
         <div class="spacer"></div>
         <div class="wm" style="font-size:64px;line-height:.9">Sara</div>
-        <p class="t2">Il front desk del tuo locale.<br>Accedi per iniziare.</p>
-        <div class="field"><label for="l-email">La tua email</label><div class="input focus" id="l-email">giulia@salonenova.it</div></div>
+        <p class="t2">Il front desk del tuo locale.<br>Accedi o registrati.</p>
+        <button class="btn gbtn"><svg viewBox="0 0 48 48" width="18" height="18" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Continua con Google</button>
+        <div class="or">oppure con email</div>
+        <div class="field"><label for="l-email">La tua email</label><div class="input" id="l-email">giulia@salonenova.it</div></div>
         <button class="btn">Inviami il link</button>
-        <p class="small" style="text-align:center">Ti mandiamo un link sicuro. Niente password da ricordare.</p>
         <div class="spacer"></div>
-        <p class="small" style="text-align:center">Nuovo su Sara? Usa la stessa email: creiamo il tuo account.</p>
+        <p class="small" style="text-align:center">Continuando accetti i <b class="lk">Termini</b> e confermi di aver letto l'<b class="lk">Informativa privacy</b> di Sara.</p>
       </div>
-    </div></div><p class="cap"><span class="n">0.1</span><b>Inserisci email</b>Un solo campo. Stessa schermata per accesso e registrazione.</p></div>
+    </div></div><p class="cap"><span class="n">0.1</span><b>Accesso</b>Google in un tocco, oppure link via email. Stessa schermata per entrare e registrarsi.</p></div>
     <div class="shot"><div class="phone"><div class="screen" data-app="none">
       <div class="body" style="padding:28px 22px 24px;gap:16px">
         <div class="spacer"></div>
@@ -639,6 +665,18 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
         <p class="link">Usa un'altra email</p>
       </div>
     </div></div><p class="cap"><span class="n">0.2</span><b>Link inviato</b>Conferma chiara, rinvio a tempo, via d'uscita.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="none">
+      <div class="body" style="padding:24px 22px 24px;gap:16px">
+        <div style="display:flex;gap:12px;align-items:center"><span class="av" style="width:46px;height:46px;font-size:17px">G</span><div><b>Giulia Marino</b><p class="small">giulia.marino@gmail.com · da Google</p></div></div>
+        <p class="t1">Benvenuta su Sara, Giulia</p>
+        <p class="muted">Prima di iniziare, due conferme.</p>
+        <div class="cb"><span class="box on" role="checkbox" aria-checked="true" tabindex="0"><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Accetto i <b class="lk">Termini di servizio</b> e ho letto l'<b class="lk">Informativa privacy</b> di Sara. <b>Obbligatorio</b></span></div>
+        <div class="cb"><span class="box" role="checkbox" aria-checked="false" tabindex="0"><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Voglio ricevere via email consigli e novità su Sara. Facoltativo, puoi cambiarlo quando vuoi.</span></div>
+        <div class="note"><svg class="i"><use href="#i-lock"/></svg><span>I dati dei tuoi clienti restano del tuo salone. Sara li usa solo per conto tuo: lo mettiamo per iscritto al passo 6.</span></div>
+        <div class="spacer"></div>
+        <button class="btn">Inizia la configurazione</button>
+      </div>
+    </div></div><p class="cap"><span class="n">0.3</span><b>Primo accesso</b>Termini obbligatori, newsletter separata e mai pre-spuntata.</p></div>
   </div>
 </section>
 
@@ -688,7 +726,7 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
 
 <!-- ================= 2 WIZARD ================= -->
 <section class="s" id="s2">
-  <div class="s-head"><span class="s-num">2</span><div><p class="eyebrow">Prima volta</p><h2>Cinque passi, poi Sara è pronta</h2><p>Una domanda per schermata. Nessun prompt da scrivere: ogni scelta diventa un'istruzione per Sara, in automatico. I canali si attivano qui e si collegano dopo.</p>
+  <div class="s-head"><span class="s-num">2</span><div><p class="eyebrow">Prima volta</p><h2>Sei passi, poi Sara è pronta</h2><p>Una domanda per schermata. Nessun prompt da scrivere: ogni scelta diventa un'istruzione per Sara, in automatico. I canali si attivano qui e si collegano dopo.</p>
   <div class="rule"><svg class="i"><use href="#i-info"/></svg><span><b>Prompt automatico.</b> Nome, tipo di locale, orari, servizi e permessi generano le istruzioni di Sara. Il titolare può vederle in anteprima (sezione 8), mai scriverle.</span></div></div></div>
   <div class="row flow linear">
     <div class="shot"><div class="phone"><div class="screen" data-app="wizard" data-step="1">
@@ -712,7 +750,7 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
       <div class="body">
         <p class="t1">Ecco la tua Sara</p>
         <div class="field"><label>Come si chiama</label><div class="input">Sara</div></div>
-        <div class="field"><label>Come saluta</label><div class="input area">Ciao, sono Sara del Salone Nova. Vuoi prenotare o hai una domanda?</div></div>
+        <div class="field"><label>Come saluta</label><div class="input area">Ciao, sono Sara, l'assistente virtuale del Salone Nova. Vuoi prenotare o hai una domanda?</div></div>
         <button class="btn soft sm" style="align-self:flex-start"><svg class="i"><use href="#i-play"/></svg>Ascolta la voce</button>
         <div>
           <div class="row-sw"><div class="tx"><b>Prenota appuntamenti</b></div><button class="sw" role="switch" aria-checked="true" aria-label="Prenota"></button></div>
@@ -767,9 +805,25 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
         <div class="row-sw"><div class="tx"><b>Chiedi conferma</b><span>"Rispondi SÌ per confermare"</span></div><button class="sw" role="switch" aria-checked="true" aria-label="Conferma"></button></div>
         <p class="link" style="text-align:left;color:var(--rosso)">Ferma tutti i messaggi</p>
         <div class="spacer"></div>
+        <button class="btn">Avanti</button>
+      </div>
+    </div></div><p class="cap"><span class="n">2.5</span><b>Messaggi</b>Canale, anticipo, conferma.</p></div>
+
+    <div class="shot"><div class="phone"><div class="screen" data-app="wizard" data-step="6">
+      <div class="body">
+        <p class="t1">Dati del salone e privacy</p>
+        <div class="field"><label>Ragione sociale</label><div class="input">Nova di Giulia Marino</div></div>
+        <div style="display:grid;grid-template-columns:1.3fr 1fr;gap:8px"><div class="field"><label>Partita IVA</label><div class="input">05812340657</div></div><div class="field"><label>Codice SDI</label><div class="input">M5UXCR1</div></div></div>
+        <div style="border:1.5px dashed var(--linea);border-radius:16px;padding:11px;display:grid;gap:9px">
+          <b style="font-size:13px">Accordo sul trattamento dei dati</b>
+          <p class="small" style="color:var(--ink-2)">I dati dei clienti sono del Salone Nova. Sara li tratta solo per tuo conto, con i fornitori indicati. <b class="lk">Leggi l'accordo</b></p>
+          <div class="cb"><span class="box on" role="checkbox" aria-checked="true" tabindex="0"><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Accetto l'accordo come titolare del trattamento</span></div>
+          <div class="cb"><span class="box on" role="checkbox" aria-checked="true" tabindex="0"><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Prepara l'informativa privacy per i miei clienti</span></div>
+        </div>
+        <div class="spacer"></div>
         <button class="btn cta">Sara è pronta</button>
       </div>
-    </div></div><p class="cap"><span class="n">2.5</span><b>Messaggi</b>Canale, anticipo, conferma. CTA ambra finale.</p></div>
+    </div></div><p class="cap"><span class="n">2.6</span><b>Dati e privacy</b>Fatturazione, accordo sul trattamento dati, informativa clienti generata. CTA ambra finale.</p></div>
 
     <div class="shot"><div class="phone"><div class="screen" data-app="none">
       <div class="body" style="padding:24px 20px 20px;gap:14px">
@@ -781,6 +835,7 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
           <div class="li"><svg class="i ok"><use href="#i-check"/></svg><div class="tx"><b>Attività e orari</b></div></div>
           <div class="li"><svg class="i ok"><use href="#i-check"/></svg><div class="tx"><b>Sara e permessi</b></div></div>
           <div class="li"><svg class="i ok"><use href="#i-check"/></svg><div class="tx"><b>4 servizi · 3 operatori</b></div></div>
+          <div class="li"><svg class="i ok"><use href="#i-check"/></svg><div class="tx"><b>Privacy</b><span>Accordo firmato, informativa pronta</span></div></div>
           <div class="li"><svg class="i todo"><use href="#i-tel"/></svg><div class="tx"><b>Telefono</b><span>Da collegare</span></div></div>
           <div class="li"><svg class="i todo"><use href="#i-wa"/></svg><div class="tx"><b>WhatsApp</b><span>Da collegare</span></div></div>
         </div>
@@ -788,7 +843,7 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
         <button class="btn cta">Collega il primo canale</button>
         <p class="link">Vai a Oggi</p>
       </div>
-    </div></div><p class="cap"><span class="n">2.6</span><b>Sara è pronta</b>Riepilogo e un solo passo successivo: collegare un canale.</p></div>
+    </div></div><p class="cap"><span class="n">2.7</span><b>Sara è pronta</b>Riepilogo e un solo passo successivo: collegare un canale.</p></div>
   </div>
 </section>
 
@@ -936,7 +991,7 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
         <div style="display:flex;align-items:center;gap:10px;background:var(--bianco);border:1px solid var(--linea);border-radius:var(--r-pill);padding:6px 12px 6px 6px"><button class="btn sm" style="width:30px;height:30px;padding:0"><svg class="i"><use href="#i-play"/></svg></button><div style="flex:1;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--pino) 35%,var(--linea) 35%)"></div><span class="small">0:38</span></div>
         <p class="lbl">Trascrizione</p>
         <div class="chat">
-          <div class="bub out">Salone Nova, sono Sara. Come posso aiutarti?</div>
+          <div class="bub out">Salone Nova, sono Sara, l'assistente virtuale. La chiamata viene trascritta. Come posso aiutarti?</div>
           <div class="bub in">Buongiorno, volevo un taglio per domani pomeriggio.</div>
           <div class="bub out">Domani Marco è libero alle 15:00 o alle 17:30. Quale preferisci?</div>
           <div class="bub in">Le tre va benissimo. Luca Ferrara.</div>
@@ -964,7 +1019,8 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
 
 <!-- ================= 6 CLIENTI ================= -->
 <section class="s" id="s6">
-  <div class="s-head"><span class="s-num">6</span><div><p class="eyebrow">Clienti</p><h2>Rubrica che si riempie da sola</h2><p>Ogni chiamata, chat o prenotazione aggiunge o aggiorna un cliente. Dalla scheda: chiama con Sara, scrivi su WhatsApp, prenota.</p></div></div>
+  <div class="s-head"><span class="s-num">6</span><div><p class="eyebrow">Clienti</p><h2>Clienti che Sara riconosce</h2><p>Importi i clienti che hai già; poi ogni chiamata, chat o prenotazione aggiorna la scheda. Sara riconosce il numero, conosce storico e preferenze e saluta per nome. Giulia vede tutto quello che Sara ricorda, e può correggerlo o cancellarlo.</p>
+  <div class="rule"><svg class="i"><use href="#i-info"/></svg><span><b>Memoria con controllo.</b> Sara ricorda solo ciò che serve a prenotare meglio: servizi, operatore, orari, note utili. Non deduce né salva informazioni su salute o vita privata.</span></div></div></div>
   <div class="row">
     <div class="shot"><div class="phone"><div class="screen" data-app="clienti">
       <div class="body">
@@ -990,7 +1046,7 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
           <button class="btn sm ghost" style="width:100%"><svg class="i"><use href="#i-wa"/></svg>WhatsApp</button>
         </div>
         <button class="btn sm soft" style="width:100%">Prenota per Chiara</button>
-        <div class="note"><svg class="i"><use href="#i-info"/></svg><span>Preferisce Elena. Allergica all'ammoniaca. <i>Nota salvata da Sara il 3 nov.</i></span></div>
+        <div class="note"><svg class="i"><use href="#i-info"/></svg><span>Preferisce Elena e prodotti senza ammoniaca. <i>Nota salvata da Sara il 3 nov.</i></span></div>
         <p class="lbl">Storico</p>
         <div class="list">
           <div class="li"><div class="tx"><b>Piega · Elena</b><span>Oggi 9:30 · prenotato da Sara su WhatsApp</span></div></div>
@@ -999,6 +1055,52 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
         </div>
       </div>
     </div></div><p class="cap"><span class="n">6.2</span><b>Scheda cliente</b>Azioni in alto, nota di Sara, storico visite.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="clienti">
+      <div class="body">
+        <p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Clienti</p>
+        <p class="t1">Porta i clienti che hai già</p>
+        <div class="opt"><div class="ic"><svg class="i"><use href="#i-tel"/></svg></div><div class="tx"><b>Rubrica del telefono</b><span>Scegli tu quali contatti</span></div></div>
+        <div class="opt on"><div class="ic"><svg class="i"><use href="#i-copy"/></svg></div><div class="tx"><b>File Excel o CSV</b><span>Esportato da Booksy, Fresha, Treatwell o dal gestionale</span></div></div>
+        <div class="opt"><div class="ic"><svg class="i"><use href="#i-mail"/></svg></div><div class="tx"><b>Google Contatti</b></div></div>
+        <div class="alert green"><svg class="i"><use href="#i-check"/></svg><div class="tx"><b>booksy_clienti.csv letto</b>186 clienti, 1.240 appuntamenti passati. 9 doppioni uniti per numero.</div></div>
+        <div class="note"><svg class="i"><use href="#i-info"/></svg><span>Sara userà lo storico per riconoscerli e per i promemoria. Per le offerte serve il loro consenso: chi non l'ha dato non le riceve.</span></div>
+        <div class="spacer"></div>
+        <button class="btn">Importa 186 clienti</button>
+      </div>
+    </div></div><p class="cap"><span class="n">6.3</span><b>Importa clienti</b>Rubrica, file o Google. Storico appuntamenti incluso, doppioni uniti.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="clienti">
+      <div class="body">
+        <p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Chiara De Luca</p>
+        <p class="t2">Cosa ricorda Sara</p>
+        <div>
+          <div class="kv"><span>Di solito</span><b>Piega ogni 2–3 settimane</b></div>
+          <div class="kv"><span>Con</span><b>Elena</b></div>
+          <div class="kv"><span>Preferisce</span><b>Sabato mattina</b></div>
+          <div class="kv"><span>Nota</span><b>Prodotti senza ammoniaca</b></div>
+          <div class="kv"><span>Visite</span><b>12 · spesa media € 22</b></div>
+        </div>
+        <div class="row-sw"><div class="tx"><b>Sara usa questo storico</b><span>Spento: Sara la tratta come nuova</span></div><button class="sw" role="switch" aria-checked="true" aria-label="Usa storico"></button></div>
+        <p class="lbl">Consensi</p>
+        <div>
+          <div class="kv"><span>Promemoria</span><b>Sì · serve per il servizio</b></div>
+          <div class="kv"><span>Offerte e novità</span><b class="ok">Sì · 12 mar 2026, prenotazione online</b></div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><button class="btn sm soft" style="width:100%">Esporta dati</button><button class="btn sm danger" style="width:100%">Cancella cliente</button></div>
+      </div>
+    </div></div><p class="cap"><span class="n">6.4</span><b>Cosa ricorda Sara</b>Memoria leggibile, modificabile e spegnibile. Consensi con data e fonte.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="inbox" data-nonav="1">
+      <div class="body">
+        <div style="display:flex;align-items:center;gap:8px"><svg class="i"><use href="#i-back"/></svg><span class="ini">CD</span><div><b>Chiara De Luca</b><p class="small">Telefono · riconosciuta dal numero</p></div></div>
+        <span class="sys">Cliente abituale · 12 visite · ultima oggi</span>
+        <div class="chat">
+          <div class="bub out">Ciao Chiara, sono Sara, l'assistente virtuale del Salone Nova. Prenotiamo la solita piega con Elena?</div>
+          <div class="bub in">Sì! Sabato mattina se c'è posto.</div>
+          <div class="bub out">Sabato 28 Elena ha le 10:30 o le 11:00. Segno come sempre prodotti senza ammoniaca.</div>
+          <div class="bub in">10:30 perfetto, grazie!</div>
+        </div>
+        <div class="alert green"><svg class="i"><use href="#i-check"/></svg><div class="tx"><b>Prenotato in 40 secondi</b>Piega · sab 28 nov · 10:30 · Elena</div></div>
+      </div>
+    </div></div><p class="cap"><span class="n">6.5</span><b>Sara riconosce Chiara</b>Saluto per nome, propone il solito, ricorda le preferenze.</p></div>
   </div>
 </section>
 
@@ -1233,6 +1335,21 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
         </div>
       </div>
     </div></div><p class="cap"><span class="n">8.2</span><b>Informazioni e istruzioni</b>Il prompt esiste ma è in sola lettura, generato e datato.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="sara">
+      <div class="body">
+        <p class="t1">Come si presenta</p>
+        <div class="field"><label>Al telefono</label>
+          <div class="locked"><svg class="i"><use href="#i-lock"/></svg><span>Sono Sara, l'assistente virtuale del Salone Nova. La chiamata viene trascritta.</span></div>
+          <div class="input area" style="min-height:44px">Vuoi prenotare o hai una domanda?</div></div>
+        <div class="field"><label>Primo messaggio su WhatsApp</label>
+          <div class="locked"><svg class="i"><use href="#i-lock"/></svg><span>Ciao! Sono Sara, assistente virtuale del Salone Nova. Privacy: prenota.sara.app/salone-nova/privacy</span></div></div>
+        <div class="note"><svg class="i"><use href="#i-info"/></svg><span>Le parti con il lucchetto non si tolgono: i clienti devono sapere che parlano con un'AI e che la conversazione viene trascritta.</span></div>
+        <div>
+          <div class="row-sw"><div class="tx"><b>Salva le trascrizioni</b><span>Per 90 giorni</span></div><button class="sw" role="switch" aria-checked="true" aria-label="Trascrizioni"></button></div>
+          <div class="row-sw"><div class="tx"><b>Registra l'audio</b><span>Il cliente viene avvisato</span></div><button class="sw" role="switch" aria-checked="false" aria-label="Audio"></button></div>
+        </div>
+      </div>
+    </div></div><p class="cap"><span class="n">8.3</span><b>Come si presenta</b>Si dichiara assistente virtuale, avvisa della trascrizione, link all'informativa.</p></div>
   </div>
 </section>
 
@@ -1260,16 +1377,17 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
         <p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Messaggi</p>
         <p class="t1">Scrivi ai clienti</p>
         <div class="field"><label>A chi</label><div class="chips"><span class="chip">Tutti · 214</span><span class="chip on">Non tornano da 60 gg · 48</span><span class="chip">Colore · 61</span></div></div>
+        <div class="note"><svg class="i"><use href="#i-lock"/></svg><span><b>31 su 48</b> hanno detto sì alle offerte. Gli altri 17 non ricevono questo messaggio.</span></div>
         <div class="field"><label>Messaggio</label><div class="input area">Ciao {nome}, è un po' che non ci vediamo! Questo mese la piega è a € 15. Rispondi qui e Sara ti trova un posto. Salone Nova</div></div>
         <div class="field"><label>Su</label><div class="chips"><span class="chip on">WhatsApp</span><span class="chip">SMS</span></div></div>
         <div style="background:var(--ambra-soft);border-radius:16px;padding:12px;display:grid;gap:4px;font-variant-numeric:tabular-nums">
-          <div style="display:flex;justify-content:space-between"><span>48 messaggi × € 0,06</span><b>€ 2,88</b></div>
-          <div style="display:flex;justify-content:space-between" class="small"><span>Credito dopo l'invio</span><span>€ 15,52</span></div>
+          <div style="display:flex;justify-content:space-between"><span>31 messaggi × € 0,06</span><b>€ 1,86</b></div>
+          <div style="display:flex;justify-content:space-between" class="small"><span>Credito dopo l'invio</span><span>€ 16,54</span></div>
         </div>
         <p class="small">Chi risponde "STOP" non riceve più messaggi.</p>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><button class="btn ghost sm" style="width:100%">Programma</button><button class="btn cta sm" style="width:100%">Invia ora</button></div>
       </div>
-    </div></div><p class="cap"><span class="n">9.2</span><b>Campagna</b>Destinatari con numeri, testo con nome, stima in euro prima di inviare.</p></div>
+    </div></div><p class="cap"><span class="n">9.2</span><b>Campagna</b>Solo a chi ha dato il consenso. Stima in euro prima di inviare.</p></div>
   </div>
 </section>
 
@@ -1337,11 +1455,13 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
         <div class="field"><label>Nome</label><div class="input">Anna Coppola</div></div>
         <div class="field"><label>Cellulare</label><div class="input">+39 349 551 7720</div></div>
         <div class="row-sw"><div class="tx"><b>Promemoria su WhatsApp</b></div><button class="sw" role="switch" aria-checked="true" aria-label="Promemoria"></button></div>
+        <div class="cb"><span class="box" role="checkbox" aria-checked="false" tabindex="0"><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Voglio ricevere offerte e novità dal Salone Nova. Facoltativo.</span></div>
+        <p class="small">Prenotando dichiari di aver letto l'<b class="lk">informativa privacy</b> del Salone Nova.</p>
         <div class="spacer"></div>
         <button class="btn cta">Prenota</button>
         <p class="small" style="text-align:center">Gestito da <i style="font-family:var(--f-display);color:var(--pino)">Sara</i></p>
       </div>
-    </div></div><p class="cap"><span class="n">10.4</span><b>Conferma</b>Riepilogo, due campi, promemoria WhatsApp.</p></div>
+    </div></div><p class="cap"><span class="n">10.4</span><b>Conferma</b>Riepilogo, due campi, promemoria. Offerte solo con spunta facoltativa, link all'informativa del salone.</p></div>
   </div>
 </section>
 
@@ -1397,6 +1517,71 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
   </div>
 </section>
 
+<!-- ================= 12 PRIVACY ================= -->
+<section class="s" id="s12">
+  <div class="s-head"><span class="s-num">12</span><div><p class="eyebrow">Privacy e dati</p><h2>Chi è titolare di cosa, e dove si vede</h2><p>Sara gestisce dati di due soggetti diversi: il titolare dell'attività e i suoi clienti. L'interfaccia lo rende chiaro e dà al locale gli strumenti per rispondere ai clienti.</p>
+  <div class="rule"><svg class="i"><use href="#i-info"/></svg><span><b>Da validare.</b> Ruoli, testi e tempi di conservazione sono una proposta di prodotto: vanno fatti verificare da un legale o da un DPO prima del lancio.</span></div></div></div>
+  <div class="roles">
+    <div><p class="who">Account di Giulia</p><h3>Sara è titolare</h3><p>Email, pagamenti, fatture, uso dell'app. Informativa e termini di Sara al primo accesso (0.3).</p></div>
+    <div><p class="who">Clienti del salone</p><h3>Il Salone Nova è titolare</h3><p>Nomi, telefoni, appuntamenti, conversazioni. Sara è responsabile del trattamento (art. 28 GDPR), con l'accordo accettato al passo 2.6.</p></div>
+    <div><p class="who">Fornitori di Sara</p><h3>Sub-responsabili elencati</h3><p>Voce e AI, telefonia, WhatsApp, hosting. Indicati nell'accordo, con avviso al locale se cambiano.</p></div>
+  </div>
+  <div class="row">
+    <div class="shot"><div class="phone"><div class="screen" data-app="">
+      <div class="body">
+        <p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Profilo</p>
+        <p class="t1">Privacy e dati</p>
+        <div class="list">
+          <div class="li"><div class="tx"><b>Accordo trattamento dati</b><span>Accettato il 26 nov 2026</span></div><svg class="i"><use href="#i-next"/></svg></div>
+          <div class="li"><div class="tx"><b>Informativa per i clienti</b><span>Pubblicata · aggiornata 26 nov</span></div><svg class="i"><use href="#i-next"/></svg></div>
+          <div class="li"><div class="tx"><b>Fornitori</b><span>4 · tutti con dati in UE</span></div><svg class="i"><use href="#i-next"/></svg></div>
+          <div class="li"><div class="tx"><b>Richieste dei clienti</b><span>1 da gestire</span></div><span class="src am">1</span></div>
+        </div>
+        <p class="lbl">Per quanto teniamo i dati</p>
+        <div>
+          <div class="kv"><span>Trascrizioni</span><b>90 giorni</b></div>
+          <div class="kv"><span>Audio delle chiamate</span><b>Non registrato</b></div>
+          <div class="kv"><span>Clienti inattivi</span><b>Anonimi dopo 24 mesi</b></div>
+        </div>
+        <p class="lbl">Il tuo account</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><button class="btn sm soft" style="width:100%">Scarica i miei dati</button><button class="btn sm danger" style="width:100%">Elimina account</button></div>
+      </div>
+    </div></div><p class="cap"><span class="n">12.1</span><b>Privacy e dati</b>Accordo, informativa, fornitori, tempi di conservazione, export e cancellazione.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="">
+      <div class="body">
+        <p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Privacy e dati</p>
+        <p class="t1">Informativa per i tuoi clienti</p>
+        <p class="small">Scritta da Sara con i dati del setup. Rivedila e pubblicala.</p>
+        <div class="doc">
+          <div><b>Titolare</b>Nova di Giulia Marino, Via dei Mercanti 42, Salerno · P.IVA 05812340657</div>
+          <div><b>Quali dati</b>Nome, telefono, appuntamenti, conversazioni con l'assistente virtuale Sara.</div>
+          <div><b>Perché</b>Prenotazioni e promemoria. Offerte solo con il tuo consenso.</div>
+          <div><b>Per quanto</b>Trascrizioni 90 giorni; dati cliente fino a 24 mesi dall'ultima visita.</div>
+          <div><b>I tuoi diritti</b>Accesso, correzione, cancellazione: scrivi su WhatsApp o a info@salonenova.it</div>
+        </div>
+        <p class="lbl">Dove compare</p>
+        <div class="chips"><span class="chip on">Pagina booking</span><span class="chip on">Primo messaggio WhatsApp</span><span class="chip on">Saluto al telefono</span><span class="chip on">Widget</span></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><button class="btn sm ghost" style="width:100%">Modifica</button><button class="btn sm" style="width:100%">Pubblicata ✓</button></div>
+      </div>
+    </div></div><p class="cap"><span class="n">12.2</span><b>Informativa clienti</b>Generata in automatico, in italiano semplice, collegata a tutti i canali.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="">
+      <div class="body">
+        <p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Richieste dei clienti</p>
+        <div class="alert"><svg class="i"><use href="#i-hand"/></svg><div class="tx"><b>Paolo Amato chiede di cancellare i suoi dati</b>WhatsApp · ieri 19:40. Sara gli ha risposto che il salone se ne occupa entro 30 giorni.</div></div>
+        <p class="t2">Cosa viene cancellato</p>
+        <div class="list">
+          <div class="li"><svg class="i"><use href="#i-clienti"/></svg><div class="tx"><b>Scheda, numero e note</b></div></div>
+          <div class="li"><svg class="i"><use href="#i-inbox"/></svg><div class="tx"><b>14 conversazioni e trascrizioni</b></div></div>
+          <div class="li"><svg class="i"><use href="#i-agenda"/></svg><div class="tx"><b>7 appuntamenti passati</b><span>Restano anonimi nei conti del salone</span></div></div>
+        </div>
+        <div class="note"><svg class="i"><use href="#i-info"/></svg><span>L'appuntamento di sabato 5 dicembre viene annullato e Paolo riceve una conferma.</span></div>
+        <div class="spacer"></div>
+        <button class="btn danger">Cancella i dati di Paolo</button>
+      </div>
+    </div></div><p class="cap"><span class="n">12.3</span><b>Richiesta di cancellazione</b>Arriva in Inbox, Sara risponde al cliente, Giulia conferma con un tocco.</p></div>
+  </div>
+</section>
+
 <!-- ================= MOTORE ================= -->
 <section class="s" id="motore">
   <div class="s-head"><span class="s-num">⚙</span><div><p class="eyebrow">Dietro le quinte</p><h2>Cosa non vede l'utente</h2><p>Ogni parola dell'interfaccia corrisponde a un pezzo del motore. Il titolare vede la colonna di sinistra; il team gestisce quella di destra.</p></div></div>
@@ -1411,6 +1596,10 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
       <tr><td><b>Istruzioni di Sara (sola lettura)</b></td><td>System prompt generato da template + dati setup, versionato</td><td>Sara</td></tr>
       <tr><td><b>Salone Nova</b></td><td><code>tenant_id</code>, isolamento dati, una sola istanza agente per tenant</td><td>Ovunque</td></tr>
       <tr><td><b>Credito € 18,40</b></td><td>Wallet prepagato, metering per minuto, messaggio e canone numero</td><td>Header, Profilo</td></tr>
+      <tr><td><b>Sara riconosce Chiara</b></td><td>Profilo cliente del tenant cercato dal numero chiamante o dall'ID WhatsApp; storico e preferenze inseriti nel contesto della conversazione</td><td>Clienti, Inbox</td></tr>
+      <tr><td><b>Importa clienti</b></td><td>Parser CSV e vCard, deduplica per numero, import storico appuntamenti</td><td>Clienti</td></tr>
+      <tr><td><b>Consensi, informativa, cancellazione</b></td><td>Registro consensi con data, fonte e testo mostrato; informativa da template; job di conservazione e cancellazione a cascata</td><td>Booking, Clienti, Privacy</td></tr>
+      <tr><td><b>Accedi con Google</b></td><td>OAuth Google accanto al magic link, stesso account per email</td><td>Login</td></tr>
       <tr><td><b>Passa a me</b></td><td>Flag handoff sulla conversazione: l'agente smette di rispondere, notifica push al titolare</td><td>Inbox, Oggi</td></tr>
     </tbody>
   </table></div>
@@ -1432,6 +1621,11 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
       <tr><td><b>Wallet prepagato con stime</b></td><td><span class="p2">P2</span></td><td>Raro</td><td class="ok">Pronta (1)</td><td class="todo">Da collegare</td></tr>
       <tr><td><b>Campagne "Scrivi ai clienti"</b></td><td><span class="p2">P2</span></td><td>Diffuso</td><td class="ok">Pronta (9.2)</td><td class="todo">Da collegare</td></tr>
       <tr><td><b>Report e statistiche</b></td><td><span class="p2">P2</span></td><td>Diffuso</td><td class="todo">Solo riepilogo in Oggi</td><td class="no">Non iniziato</td></tr>
+      <tr><td><b>Privacy: consensi, accordo dati, cancellazione</b></td><td><span class="p0">P0</span></td><td>Standard</td><td class="ok">Pronta (0.3, 2.6, 12)</td><td class="no">Non iniziato</td></tr>
+      <tr><td><b>Memoria e riconoscimento clienti</b></td><td><span class="p1">P1</span></td><td>Parziale</td><td class="ok">Pronta (6.4, 6.5)</td><td class="todo">Da collegare</td></tr>
+      <tr><td><b>Import clienti esistenti</b></td><td><span class="p1">P1</span></td><td>Standard</td><td class="ok">Pronta (6.3)</td><td class="no">Non iniziato</td></tr>
+      <tr><td><b>Fatturazione elettronica (SDI)</b></td><td><span class="p1">P1</span></td><td>Standard</td><td class="todo">Solo dati al passo 2.6</td><td class="no">Non iniziato</td></tr>
+      <tr><td><b>Accesso con Google</b></td><td><span class="p2">P2</span></td><td>Standard</td><td class="ok">Pronta (0.1)</td><td class="todo">Da collegare</td></tr>
       <tr><td><b>Italiano nativo, prefissi e operatori IT</b></td><td><span class="dx">Differenza</span></td><td>Raro</td><td class="ok">Pronta</td><td class="todo">Voce da tarare</td></tr>
       <tr><td><b>WhatsApp-first</b></td><td><span class="dx">Differenza</span></td><td>Parziale</td><td class="ok">Pronta (7)</td><td class="todo">Da collegare</td></tr>
       <tr><td><b>Prompt automatico dal setup</b></td><td><span class="dx">Differenza</span></td><td>Raro</td><td class="ok">Pronta (2, 8)</td><td class="todo">Generatore da scrivere</td></tr>
@@ -1444,13 +1638,15 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
   <div>
     <p class="eyebrow" style="color:#F7C98A">Checkpoint · 26 novembre 2026</p>
     <h2>UI completa da mostrare;<br><em>backend ancora da collegare.</em></h2>
-    <p>Tutte le schermate del percorso titolare e cliente sono disegnate con copy reale: 12 aree, oltre 40 schermate, stati di errore inclusi. Prossimo passo: collegare i tre P0 al motore esistente.</p>
+    <p>Tutte le schermate del percorso titolare e cliente sono disegnate con copy reale: 13 aree, oltre 50 schermate, stati di errore inclusi. Prossimo passo: collegare i tre P0 al motore esistente.</p>
   </div>
   <ul>
     <li><span class="k y">UI</span><span><b>Login, wizard, Oggi, Agenda, Inbox, Clienti</b> · pronte</span></li>
     <li><span class="k y">UI</span><span><b>Canali: WhatsApp, Telefono, Widget</b> · flussi completi con errori</span></li>
     <li><span class="k y">UI</span><span><b>Sara, Messaggi, Booking, Credito</b> · pronte</span></li>
+    <li><span class="k y">UI</span><span><b>Google, privacy, consensi, memoria clienti</b> · pronte</span></li>
     <li><span class="k n">Da fare</span><span><b>Agenda e Inbox su dati reali</b> · P0</span></li>
+    <li><span class="k n">Da fare</span><span><b>Registro consensi e cancellazione</b> · P0, con verifica legale</span></li>
     <li><span class="k n">Da fare</span><span><b>Handoff dall'agente vocale e WhatsApp</b> · P0</span></li>
     <li><span class="k n">Da fare</span><span><b>Generatore del prompt e metering del credito</b></span></li>
   </ul>
@@ -1478,14 +1674,16 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
     if(app==="none"){s.insertAdjacentHTML('afterbegin',notch);return;}
     if(app==="wizard"){
       var st=+s.dataset.step, bars='';
-      for(var k=1;k<=5;k++) bars+='<i'+(k<=st?' class="d"':'')+'></i>';
-      s.insertAdjacentHTML('afterbegin',notch+'<header class="ah min"><span class="wm">Sara</span><span class="step">Passo '+st+' di 5</span></header><div style="padding:10px 16px 0"><div class="progress">'+bars+'</div></div>');
+      for(var k=1;k<=6;k++) bars+='<i'+(k<=st?' class="d"':'')+'></i>';
+      s.insertAdjacentHTML('afterbegin',notch+'<header class="ah min"><span class="wm">Sara</span><span class="step">Passo '+st+' di 6</span></header><div style="padding:10px 16px 0"><div class="progress">'+bars+'</div></div>');
       return;
     }
     s.insertAdjacentHTML('afterbegin',notch+header(s));
     if(!s.dataset.nonav) s.insertAdjacentHTML('beforeend',nav(app));
   });
   document.addEventListener('click',function(e){
+    var bx=e.target.closest('.cb .box');
+    if(bx){var v=bx.classList.toggle('on');bx.setAttribute('aria-checked',v);return;}
     var sw=e.target.closest('.sw');
     if(sw){sw.setAttribute('aria-checked',sw.getAttribute('aria-checked')==="true"?"false":"true");return;}
     var st=e.target.closest('[data-toggle-status]');
@@ -1554,9 +1752,10 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
   var notes={
     '3.1':[[93,27,'<b>Serve te</b> raccoglie solo ciò che chiede Giulia: handoff e chiamate perse, ognuno con la sua azione.'],[93,74,'Gli appuntamenti mostrano l’origine: <b>da Sara</b> in verde, spostati compresi.'],[97,8,'Stato di Sara e credito restano nell’header di ogni schermata.']],
     '7.0':[[93,22,'Lo stato di ogni canale è detto a parole: <b>Attivo</b>, <b>Collega</b>, spento.'],[93,70,'La regola resta visibile: su WhatsApp Sara scrive, le chiamate passano dal Telefono.']],
+    '6.4':[[93,22,'Sara impara da prenotazioni e conversazioni: abitudini, operatore, orari.'],[93,52,'Un interruttore per cliente: spento, Sara non usa lo storico.'],[93,80,'Consensi con data e fonte; esporta o cancella in un tocco.']],
     '5.2':[[93,30,'Sara spiega al cliente perché passa la mano, senza lasciarlo in attesa.'],[93,79,'Suggerisce una risposta con uno slot davvero libero in agenda.'],[24,92,'<b>Passa a me</b>: Sara tace finché Giulia non la riattiva.']],
     '8.2':[[93,22,'Le informazioni si scrivono in italiano semplice, una voce alla volta.'],[93,72,'Le istruzioni esistono ma sono in sola lettura: generate, datate, aggiornate a ogni modifica.']],
-    '9.2':[[93,24,'Segmenti pronti, con il numero di destinatari.'],[93,64,'Costo e credito residuo visibili <b>prima</b> di inviare.'],[75,90,'Invia ora o programma: nessuna conferma nascosta.']]
+    '9.2':[[93,30,'Scrive solo a chi ha detto sì alle offerte; gli esclusi sono contati e dichiarati.'],[93,70,'Costo e credito residuo visibili <b>prima</b> di inviare.'],[75,90,'Invia ora o programma: nessuna conferma nascosta.']]
   };
   Object.keys(notes).forEach(function(k){
     var s=shotByNum(k); if(!s) return;
