@@ -313,6 +313,120 @@ footer{font-size:12px;color:var(--ink-3);padding-bottom:40px}
 .cover > *{animation:fadeUp .7s cubic-bezier(.2,.7,.2,1) both}
 .cover > *:nth-child(2){animation-delay:.12s}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* ===== v2: rifinitura visiva ===== */
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--pino)}
+.full{box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax);background:var(--band)}
+
+html,body{overflow-x:clip}
+body{margin:0}
+.hero .screen{color:var(--inchiostro)}
+/* Hero */
+.hero{--band:var(--pino);position:relative;color:var(--foam);background:var(--pino);box-shadow:0 0 0 100vmax var(--pino);clip-path:inset(0 -100vmax);
+  margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 56px);padding-bottom:72px}
+.hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,540px);gap:40px;align-items:center}
+.hero .eyebrow{color:#A9CDBD}
+.hero-wm{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:clamp(112px,16vw,214px);line-height:.8;letter-spacing:-.04em;color:var(--foam);display:flex;align-items:flex-end;gap:.1em;margin:18px 0 0 -.04em}
+.wave{width:.3em;height:.3em;margin-bottom:.1em;flex:none}
+.wave rect{fill:#F7C98A;transform-box:fill-box;transform-origin:center;animation:bar 1.8s ease-in-out infinite}
+.wave rect:nth-child(2){animation-delay:.15s}.wave rect:nth-child(3){animation-delay:.3s}.wave rect:nth-child(4){animation-delay:.45s}.wave rect:nth-child(5){animation-delay:.6s}
+@keyframes bar{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.55)}}
+.hero-sub{font-family:var(--f-display);font-size:clamp(22px,2.3vw,30px);line-height:1.28;max-width:27ch;color:#E4EFE9;margin-top:28px;text-wrap:pretty}
+.hero-sub em{color:#F7C98A}
+.hero-cta{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}
+.hero-cta .btn{width:auto;text-decoration:none;padding:14px 24px;font-size:15px}
+.hero-ghost{background:transparent;border:1.5px solid rgba(250,252,251,.38);color:var(--foam)}
+.hero-ghost:hover{background:rgba(250,252,251,.08)}
+.hero-foot{margin-top:24px;font-size:13.5px;color:#A9CDBD;max-width:46ch}
+.hero-foot b{color:var(--foam)}
+.hero-copy > *{animation:fadeUp .8s cubic-bezier(.2,.7,.2,1) both}
+.hero-copy > *:nth-child(2){animation-delay:.06s}.hero-copy > *:nth-child(3){animation-delay:.14s}.hero-copy > *:nth-child(4){animation-delay:.22s}.hero-copy > *:nth-child(5){animation-delay:.3s}
+.hero-stage{position:relative;height:660px}
+.hero-stage::before{content:"";position:absolute;inset:-80px -120px;background:repeating-radial-gradient(circle at 50% 50%,transparent 0 54px,rgba(250,252,251,.06) 54px 55px);
+  -webkit-mask-image:radial-gradient(circle at 50% 50%,#000 30%,transparent 68%);mask-image:radial-gradient(circle at 50% 50%,#000 30%,transparent 68%);pointer-events:none}
+.hero-stage .phone{position:absolute;top:20px;left:50%;margin-left:-144px;box-shadow:inset 0 0 0 1.5px #3C4F48,0 40px 70px -30px rgba(0,0,0,.55)}
+.hero-stage .p-c{z-index:3;animation:rise .9s .1s cubic-bezier(.2,.7,.2,1) both}
+.hero-stage .p-l{z-index:1;transform:translate(-168px,46px) rotate(-7deg) scale(.84);opacity:.96}
+.hero-stage .p-r{z-index:2;transform:translate(168px,46px) rotate(7deg) scale(.84);opacity:.96}
+@keyframes rise{from{transform:translateY(24px);opacity:.001}to{transform:none;opacity:1}}
+.wa-top{display:flex;align-items:center;gap:8px;padding:6px 12px 10px;background:#F0F2EF;border-bottom:1px solid var(--linea);flex:none}
+.wa-top div{display:flex;flex-direction:column;line-height:1.2}.wa-top b{font-size:13px}.wa-top span{font-size:10.5px;color:var(--ink-3)}
+.wa-bg{background:#EFEAE2}
+.wa-bg .bub.in{background:#fff}
+@media (max-width:980px){.hero-in{grid-template-columns:1fr}.hero-stage{max-width:540px;width:100%;margin-inline:auto}}
+@media (max-width:620px){.hero-stage{height:640px}.hero-stage .p-l,.hero-stage .p-r{display:none}.hero{padding-bottom:40px}}
+
+/* Fatti */
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding-block:36px;gap:24px}
+.facts div{display:flex;flex-direction:column;gap:2px;font-size:13.5px;color:var(--ink-2);padding-right:12px}
+.facts .fig{font-family:var(--f-display);font-size:52px;line-height:1;color:var(--pino);font-weight:400;font-variant-numeric:lining-nums;margin-bottom:8px}
+.facts b{color:var(--inchiostro);font-size:15px}
+@media (max-width:820px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Indice sticky */
+.topbar{--band:var(--nebbia);position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;align-items:center;gap:16px;padding-block:10px;
+  background:var(--nebbia);box-shadow:0 0 0 100vmax var(--nebbia);clip-path:inset(0 -100vmax -1px);border-bottom:1px solid var(--linea)}
+.topbar .wm{font-size:22px;flex:none}
+.tb{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;min-width:0}
+.tb::-webkit-scrollbar{display:none}
+.tb a{flex:none;font-size:12.5px;font-weight:700;color:var(--ink-2);text-decoration:none;padding:6px 11px;border-radius:var(--r-pill);white-space:nowrap}
+.tb a:hover{background:var(--pino-tint);color:var(--pino)}
+.tb a.act{background:var(--pino);color:var(--foam)}
+section[id],header[id]{scroll-margin-top:calc(env(safe-area-inset-top,0px) + 60px)}
+
+/* Sezioni a bande alterne */
+section.s{border-top:0;padding-block:80px}
+section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(--foam);clip-path:inset(0 -100vmax)}
+.s-head{grid-template-columns:140px minmax(0,1fr);margin-bottom:44px}
+.s-num{font-size:112px;line-height:.78;font-style:italic;font-weight:400;color:transparent;-webkit-text-stroke:1.3px var(--pino);letter-spacing:-.04em}
+.s-head h2{font-size:clamp(30px,3.6vw,46px)}
+@media (max-width:640px){.s-head{grid-template-columns:1fr}.s-num{font-size:72px}section.s{padding-block:56px}}
+
+/* Telefono più realistico */
+.phone{position:relative;background:linear-gradient(150deg,#2C3E37 0%,#14241F 45%,#0C1814 100%);padding:7px;border-radius:46px;
+  box-shadow:inset 0 0 0 1.5px #3C4F48,0 1px 0 rgba(20,36,31,.05),0 34px 60px -34px rgba(20,36,31,.55),0 10px 22px -14px rgba(20,36,31,.35)}
+.phone::before{content:"";position:absolute;right:-2px;top:130px;width:3px;height:64px;border-radius:0 3px 3px 0;background:#2C3E37}
+.screen{border-radius:39px}
+.screen::after{content:"";position:absolute;left:50%;bottom:7px;width:104px;height:4px;margin-left:-52px;border-radius:4px;background:var(--inchiostro);opacity:.85;z-index:6;pointer-events:none}
+.nav{padding-bottom:20px}
+.composer{padding-bottom:22px}
+.body{padding-bottom:24px}
+.notch{height:28px;padding-top:4px}
+.notch i{width:84px;height:22px;border-radius:14px}
+
+/* Alert: il bottone va a capo invece di schiacciare il testo */
+.alert{flex-wrap:wrap}
+.alert .tx{flex:1 1 170px}
+.alert .btn.sm{margin-left:26px}
+
+/* Didascalie */
+.cap .n{display:inline-block;background:var(--pino-tint);color:var(--pino);border-radius:var(--r-pill);padding:2px 9px;font-size:11.5px;margin:0 0 6px}
+.cap b{font-family:var(--f-display);font-weight:500;font-size:19px;line-height:1.2;margin-bottom:3px}
+
+/* Flussi su binario orizzontale */
+.row.flow{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;padding:6px 4px 22px;margin-inline:-4px;gap:36px;scrollbar-width:thin;scrollbar-color:var(--pino) var(--pino-soft)}
+.flow .shot{flex:none;scroll-snap-align:start;position:relative}
+.flow.linear .shot + .shot::before{content:"";position:absolute;left:-30px;top:300px;width:24px;height:24px;border-radius:50%;background:var(--bianco) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231F5C4A' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h13M13 6l6 6-6 6'/%3E%3C/svg%3E") center/14px no-repeat;border:1px solid var(--linea)}
+.hint{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:var(--ink-3);margin:-8px 0 12px}
+.hint::after{content:"";height:1px;flex:1;background:var(--linea);max-width:120px}
+.entry{align-self:flex-start;font-size:11.5px;font-weight:800;color:var(--ambra-ink);background:var(--ambra-soft);border-radius:var(--r-pill);padding:4px 11px;margin-left:6px}
+.entry.start{color:var(--pino);background:var(--pino-tint)}
+
+/* Schermate annotate */
+.shot.feat{width:auto;max-width:100%;flex-direction:row;flex-wrap:wrap;gap:20px 32px;align-items:flex-start}
+.feat .notes{width:260px;max-width:100%;display:flex;flex-direction:column;gap:18px;padding-top:28px}
+.feat .notes .cap{padding:0}
+.feat .notes .cap b{font-size:24px}
+.feat ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.feat li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;font-size:14px;color:var(--ink-2);line-height:1.45}
+.pin,.feat li i{width:24px;height:24px;border-radius:50%;background:var(--ambra);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;font-style:normal;font-variant-numeric:tabular-nums}
+.pin{position:absolute;z-index:8;transform:translate(-50%,-50%);box-shadow:0 0 0 4px rgba(217,119,6,.22),0 2px 6px rgba(20,36,31,.25)}
+
+/* Token più editoriali */
+.swatch i{height:72px;border-radius:16px}
+.sw-row .swatch:first-child{grid-column:span 2}
+.spec .d{font-size:52px}
 </style>
 
 <!-- icone -->
@@ -350,28 +464,41 @@ footer{font-size:12px;color:var(--ink-3);padding-bottom:40px}
 <div class="wrap">
 
 <!-- ================= COVER ================= -->
-<header class="cover" id="cover">
-  <div>
-    <p class="eyebrow">Front desk AI per attività locali · Italia</p>
-    <div class="wm-hero" aria-label="Sara">Sara<span class="live" aria-hidden="true"></span></div>
-    <p class="sub">Sara è l'assistente AI del tuo locale. <em>Risponde, prenota e contatta i clienti</em> su telefono, WhatsApp e sito. Tu gestisci tutto da un'app semplice.</p>
-    <div class="meta">
-      <span class="tag">Saloni</span><span class="tag">Studi</span><span class="tag">Ristoranti</span><span class="tag">Negozi</span>
-      <span class="tag">Esempio: Salone Nova · Giulia · Salerno</span>
+<header class="hero" id="cover">
+  <div class="hero-in">
+    <div class="hero-copy">
+      <p class="eyebrow">Front desk AI · attività locali · Italia</p>
+      <h1 class="hero-wm"><span>Sara</span><svg class="wave" viewBox="0 0 50 50" aria-hidden="true"><rect x="2" y="18" width="6" height="14" rx="3"/><rect x="12" y="10" width="6" height="30" rx="3"/><rect x="22" y="2" width="6" height="46" rx="3"/><rect x="32" y="10" width="6" height="30" rx="3"/><rect x="42" y="18" width="6" height="14" rx="3"/></svg></h1>
+      <p class="hero-sub">L'assistente AI del tuo locale. <em>Risponde, prenota e contatta i clienti</em> su telefono, WhatsApp e sito. Tu gestisci tutto da un'app semplice.</p>
+      <div class="hero-cta"><a class="btn cta" href="#mappa">Segui il percorso</a><a class="btn hero-ghost" href="#s3">Vai alle schermate</a></div>
+      <p class="hero-foot">Saloni · studi · ristoranti · negozi. Esempio in tutte le schermate: <b>Salone Nova</b>, la titolare <b>Giulia</b>, Salerno.</p>
     </div>
-    <div class="diff">
-      <div><b>Italiano nativo</b>Voce, testi e orari pensati per l'Italia.</div>
-      <div><b>WhatsApp-first</b>Chat, promemoria e conferme dove i clienti già scrivono.</div>
-      <div><b>Una Sara per attività</b>Un solo assistente, niente zoo di agenti.</div>
-      <div><b>Zero prompt</b>Le istruzioni nascono dal setup, in automatico.</div>
-    </div>
-  </div>
-  <div class="cover-phone">
-    <div class="shot">
-      <div class="phone"><div class="screen" data-app="oggi">
+    <div class="hero-stage" aria-label="Tre schermate di esempio">
+      <div class="phone p-l"><div class="screen" data-app="none">
+        <div class="wa-top"><svg class="i"><use href="#i-back"/></svg><span class="bk-logo" style="width:32px;height:32px;font-size:16px;border-radius:50%">N</span><div><b>Salone Nova</b><span>Account business</span></div></div>
+        <div class="body wa-bg">
+          <span class="sys">Oggi</span>
+          <div class="bub me" style="background:#D8F2DF">Ciao, avete posto sabato per una piega?<small>18:02</small></div>
+          <div class="bub in">Ciao! Sono Sara del Salone Nova. Sabato ho le 10:30 con Elena o le 16:00 con Giulia. Quale preferisci?<small>18:02</small></div>
+          <div class="bub me" style="background:#D8F2DF">10:30 perfetto 🙏<small>18:03</small></div>
+          <div class="bub in">Fatto ✓ Sabato 28 alle 10:30 con Elena. Ti ricordo tutto venerdì.<small>18:03</small></div>
+        </div>
+      </div></div>
+      <div class="phone p-r"><div class="screen" data-app="agenda">
+        <div class="body">
+          <div class="days"><span class="on">GIO<b>26</b></span><span>VEN<b>27</b></span><span>SAB<b>28</b></span><span>MAR<b>1</b></span></div>
+          <div class="list">
+            <div class="li"><span class="time">09:00</span><div class="tx"><b>Rosa Califano</b><span>Taglio donna · Giulia</span></div></div>
+            <div class="li"><span class="time">09:45</span><div class="tx"><b style="color:var(--ink-3)">Libero</b><span>fino alle 11:00</span></div><button class="btn sm soft">+</button></div>
+            <div class="li"><span class="time">11:00</span><div class="tx"><b>Martina Gallo</b><span>Colore · Giulia</span></div><span class="src wa">da Sara</span></div>
+            <div class="li"><span class="time">14:30</span><div class="tx"><b>Sofia Romano</b><span>Piega · Elena</span></div><span class="src wa">da Sara</span></div>
+          </div>
+        </div>
+      </div></div>
+      <div class="phone p-c"><div class="screen" data-app="oggi">
         <div class="body">
           <div><p class="small">Giovedì 26 novembre</p><p class="t1">Buongiorno, Giulia</p></div>
-          <div class="alert green"><svg class="i"><use href="#i-sara"/></svg><div class="tx"><b>Sara ha gestito 9 conversazioni</b>4 prenotazioni, 1 spostamento, 0 perse.</div></div>
+          <div class="alert green"><svg class="i"><use href="#i-sara"/></svg><div class="tx"><b>Sara ha gestito 9 conversazioni</b>4 prenotazioni, 1 spostamento, nessuna persa.</div></div>
           <div class="alert"><svg class="i"><use href="#i-hand"/></svg><div class="tx"><b>Francesca Russo chiede di te</b>Domanda sul colore, su WhatsApp.</div><button class="btn sm cta">Rispondi</button></div>
           <p class="lbl">Prossimi</p>
           <div class="list">
@@ -383,6 +510,20 @@ footer{font-size:12px;color:var(--ink-3);padding-bottom:40px}
     </div>
   </div>
 </header>
+
+<div class="facts">
+  <div><span class="fig">1</span><b>Sara per attività</b><span>Un nome, una voce, nessun agente da configurare.</span></div>
+  <div><span class="fig">0</span><b>prompt da scrivere</b><span>Le istruzioni nascono dal setup, in automatico.</span></div>
+  <div><span class="fig">3→1</span><b>canali, una inbox</b><span>Telefono, WhatsApp e sito nella stessa lista.</span></div>
+  <div><span class="fig">€</span><b>credito sempre a vista</b><span>Saldo in header, stima prima di ogni invio.</span></div>
+</div>
+
+<nav class="topbar" aria-label="Indice">
+  <span class="wm">Sara</span>
+  <div class="tb">
+    <a href="#token">Token</a><a href="#mappa">Percorso</a><a href="#s0">0 Login</a><a href="#s1">1 Credito</a><a href="#s2">2 Wizard</a><a href="#s3">3 Oggi</a><a href="#s4">4 Agenda</a><a href="#s5">5 Inbox</a><a href="#s6">6 Clienti</a><a href="#s7">7 Canali</a><a href="#s8">8 Sara</a><a href="#s9">9 Messaggi</a><a href="#s10">10 Booking</a><a href="#s11">11 Stati</a><a href="#motore">Motore</a><a href="#gap">Gap</a><a href="#checkpoint">Checkpoint</a>
+  </div>
+</nav>
 
 <!-- ================= DESIGN TOKENS ================= -->
 <section class="s" id="token">
@@ -549,7 +690,7 @@ footer{font-size:12px;color:var(--ink-3);padding-bottom:40px}
 <section class="s" id="s2">
   <div class="s-head"><span class="s-num">2</span><div><p class="eyebrow">Prima volta</p><h2>Cinque passi, poi Sara è pronta</h2><p>Una domanda per schermata. Nessun prompt da scrivere: ogni scelta diventa un'istruzione per Sara, in automatico. I canali si attivano qui e si collegano dopo.</p>
   <div class="rule"><svg class="i"><use href="#i-info"/></svg><span><b>Prompt automatico.</b> Nome, tipo di locale, orari, servizi e permessi generano le istruzioni di Sara. Il titolare può vederle in anteprima (sezione 8), mai scriverle.</span></div></div></div>
-  <div class="row">
+  <div class="row flow linear">
     <div class="shot"><div class="phone"><div class="screen" data-app="wizard" data-step="1">
       <div class="body">
         <p class="t1">Com'è il tuo locale?</p>
@@ -884,7 +1025,7 @@ footer{font-size:12px;color:var(--ink-3);padding-bottom:40px}
   </div>
 
   <h3 class="sub-h">WhatsApp <small>Ho Business? → numero → codice → Attivo · Non ce l'ho → guida · Salta · Errore</small></h3>
-  <div class="row">
+  <div class="row flow">
     <div class="shot"><div class="phone"><div class="screen" data-app="canali" data-nonav="1">
       <div class="body">
         <p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Canali</p>
@@ -959,7 +1100,7 @@ footer{font-size:12px;color:var(--ink-3);padding-bottom:40px}
   </div>
 
   <h3 class="sub-h">Telefono <small>numero nuovo · il mio numero → codice → inoltro → test · solo richiami</small></h3>
-  <div class="row">
+  <div class="row flow">
     <div class="shot"><div class="phone"><div class="screen" data-app="canali" data-nonav="1">
       <div class="body">
         <p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Canali</p>
@@ -1135,7 +1276,7 @@ footer{font-size:12px;color:var(--ink-3);padding-bottom:40px}
 <!-- ================= 10 BOOKING ================= -->
 <section class="s" id="s10">
   <div class="s-head"><span class="s-num">10</span><div><p class="eyebrow">Pagina pubblica</p><h2>Prenota online, senza app</h2><p>La pagina che il cliente apre dal link in bio, dal widget o dal messaggio di Sara. Quattro passi: servizio, operatore, orario, conferma.</p></div></div>
-  <div class="row">
+  <div class="row flow linear">
     <div class="shot"><div class="phone"><div class="screen">
       <div class="notch"><span>9:41</span><i></i><span>5G</span></div>
       <div class="urlbar"><svg class="i" style="width:12px;height:12px"><use href="#i-lock"/></svg>prenota.sara.app/salone-nova</div>
@@ -1387,6 +1528,58 @@ footer{font-size:12px;color:var(--ink-3);padding-bottom:40px}
       html+='<div class="ap '+a[3]+'" style="grid-column:'+(a[0]+2)+';grid-row:'+(a[1]+2)+' / span '+a[2]+'">'+(a[5]?'<b>'+a[4]+'</b>'+a[5]:a[4])+'</div>';
     });
     cal.innerHTML=html;
+  }
+})();
+</script>
+<script>
+(function(){
+  function shotByNum(n){
+    var caps=document.querySelectorAll('.cap .n');
+    for(var i=0;i<caps.length;i++){ if(caps[i].textContent.trim()===n) return caps[i].closest('.shot'); }
+    return null;
+  }
+  // Ingressi nei flussi con bivi
+  var entries={
+    '7.1':['Da Canali › WhatsApp',1],'7.2':['7.1 → Sì, ce l’ho'],'7.3':['7.2 → Invia codice'],'7.4':['7.3 → Codice giusto'],'7.5':['7.1 → No, non ce l’ho'],'7.6':['7.3 → Codice sbagliato'],
+    '7.7':['Da Canali › Telefono',1],'7.8':['7.7 → Numero nuovo'],'7.9':['7.7 → Usa il mio'],'7.10':['7.9 → Verificato'],'7.11':['7.10 → Fatto, proviamo'],'7.12':['7.7 → Solo richiami']
+  };
+  Object.keys(entries).forEach(function(k){
+    var s=shotByNum(k); if(!s) return;
+    s.insertAdjacentHTML('afterbegin','<span class="entry'+(entries[k][1]?' start':'')+'">'+entries[k][0]+'</span>');
+  });
+  document.querySelectorAll('.row.flow').forEach(function(r){
+    r.insertAdjacentHTML('beforebegin','<p class="hint">Scorri il flusso</p>');
+  });
+  // Schermate annotate: [left %, top %, nota]
+  var notes={
+    '3.1':[[93,27,'<b>Serve te</b> raccoglie solo ciò che chiede Giulia: handoff e chiamate perse, ognuno con la sua azione.'],[93,74,'Gli appuntamenti mostrano l’origine: <b>da Sara</b> in verde, spostati compresi.'],[97,8,'Stato di Sara e credito restano nell’header di ogni schermata.']],
+    '7.0':[[93,22,'Lo stato di ogni canale è detto a parole: <b>Attivo</b>, <b>Collega</b>, spento.'],[93,70,'La regola resta visibile: su WhatsApp Sara scrive, le chiamate passano dal Telefono.']],
+    '5.2':[[93,30,'Sara spiega al cliente perché passa la mano, senza lasciarlo in attesa.'],[93,79,'Suggerisce una risposta con uno slot davvero libero in agenda.'],[24,92,'<b>Passa a me</b>: Sara tace finché Giulia non la riattiva.']],
+    '8.2':[[93,22,'Le informazioni si scrivono in italiano semplice, una voce alla volta.'],[93,72,'Le istruzioni esistono ma sono in sola lettura: generate, datate, aggiornate a ogni modifica.']],
+    '9.2':[[93,24,'Segmenti pronti, con il numero di destinatari.'],[93,64,'Costo e credito residuo visibili <b>prima</b> di inviare.'],[75,90,'Invia ora o programma: nessuna conferma nascosta.']]
+  };
+  Object.keys(notes).forEach(function(k){
+    var s=shotByNum(k); if(!s) return;
+    var ph=s.querySelector('.phone'), cap=s.querySelector('.cap');
+    s.classList.add('feat');
+    var ol='<ol>';
+    notes[k].forEach(function(n,i){
+      ph.insertAdjacentHTML('beforeend','<span class="pin" style="left:'+n[0]+'%;top:'+n[1]+'%">'+(i+1)+'</span>');
+      ol+='<li><i>'+(i+1)+'</i><span>'+n[2]+'</span></li>';
+    });
+    var box=document.createElement('div'); box.className='notes';
+    box.appendChild(cap); box.insertAdjacentHTML('beforeend',ol+'</ol>');
+    s.appendChild(box);
+  });
+  // Indice attivo
+  var links=[].slice.call(document.querySelectorAll('.tb a'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(!e.isIntersecting) return;
+        links.forEach(function(a){ var on=a.getAttribute('href')==='#'+e.target.id; a.classList.toggle('act',on); if(on&&a.scrollIntoView){ var p=a.parentNode; p.scrollTo({left:a.offsetLeft-p.clientWidth/2+a.clientWidth/2,behavior:'smooth'}); } });
+      });
+    },{rootMargin:'-40% 0px -55% 0px'});
+    links.forEach(function(a){ var t=document.querySelector(a.getAttribute('href')); if(t) io.observe(t); });
   }
 })();
 </script>
