@@ -444,6 +444,58 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
 .roles .who{font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--ambra-ink)}
 .roles h3{font-size:21px;margin:4px 0 6px}
 .roles p{font-size:14px;color:var(--ink-2)}
+/* v4: dettagli, tablet, lockscreen, specifiche */
+.lock{background:linear-gradient(170deg,#2B7660 0%,#1F5C4A 50%,#14241F 100%);color:var(--foam)}
+.lock .notch{color:var(--foam)}.lock .notch i{background:#0C1814}
+.lock::after{background:var(--foam)}
+.lk-date{text-align:center;font-size:13px;font-weight:700;color:#CFE3D8;margin-top:18px}
+.lk-time{text-align:center;font-family:var(--f-display);font-size:72px;line-height:1;font-weight:400;margin-bottom:18px;font-variant-numeric:lining-nums}
+.nt{background:rgba(250,252,251,.94);color:var(--inchiostro);border-radius:18px;padding:10px 12px;display:grid;gap:2px;font-size:12px;line-height:1.35}
+.nt .h{display:flex;align-items:center;gap:6px;font-size:10.5px;font-weight:700;color:var(--ink-3)}
+.nt .h i{width:18px;height:18px;border-radius:5px;background:var(--pino);color:var(--foam);font-family:var(--f-display);font-style:italic;font-size:12px;display:grid;place-items:center}
+.nt .h em{margin-left:auto;font-style:normal}
+.nt b{font-size:12.5px}
+.phases{display:flex;height:38px;border-radius:12px;overflow:hidden;font-size:10.5px;font-weight:800;line-height:1.15;text-align:center}
+.phases span{display:grid;place-items:center;padding:0 4px}
+.phases .busy{background:var(--pino);color:var(--foam)}
+.phases .free{background:repeating-linear-gradient(45deg,var(--pino-tint) 0 6px,var(--pino-soft) 6px 12px);color:var(--pino)}
+.big-fig{font-family:var(--f-display);font-size:54px;line-height:1;color:var(--pino);font-variant-numeric:lining-nums}
+.stat2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.stat2 div{background:var(--bianco);border:1px solid var(--linea);border-radius:14px;padding:10px}
+.stat2 b{display:block;font-family:var(--f-display);font-size:24px;font-weight:500;line-height:1.1}
+.stat2 span{font-size:11px;color:var(--ink-3)}
+.offline{background:var(--inchiostro);color:var(--foam);font-size:11.5px;font-weight:700;padding:7px 14px;display:flex;gap:8px;align-items:center;flex:none}
+.sk{background:linear-gradient(90deg,#E3ECE6 0%,#F1F6F3 50%,#E3ECE6 100%);background-size:200% 100%;border-radius:10px;animation:sk 1.4s linear infinite}
+@keyframes sk{from{background-position:200% 0}to{background-position:-200% 0}}
+/* tablet */
+.tablet{background:linear-gradient(150deg,#2C3E37 0%,#14241F 45%,#0C1814 100%);border-radius:34px;padding:12px;box-shadow:inset 0 0 0 1.5px #3C4F48,0 34px 60px -34px rgba(20,36,31,.55);max-width:100%}
+.tab-in{background:var(--foam);border-radius:24px;overflow:hidden;height:600px;display:flex;flex-direction:column}
+.tab-wrap{overflow-x:auto;padding-bottom:6px}
+.tab-wrap .tablet{min-width:980px}
+.tab-tabs{display:flex;gap:4px;padding:8px 16px;border-bottom:1px solid var(--linea);background:var(--bianco)}
+.tab-tabs a{font-size:12.5px;font-weight:700;color:var(--ink-3);padding:6px 12px;border-radius:var(--r-pill);text-decoration:none}
+.tab-tabs a.act{background:var(--pino-soft);color:var(--pino)}
+.tab-grid{flex:1;display:grid;grid-template-columns:1.35fr 1fr 1fr;min-height:0}
+.tab-col{padding:16px;border-right:1px solid var(--linea);display:flex;flex-direction:column;gap:10px;overflow:auto;font-size:13px}
+.tab-col:last-child{border-right:0;background:var(--pino-tint)}
+.mini-cal{display:grid;grid-template-columns:38px repeat(3,1fr);gap:4px;font-size:11px}
+.mini-cal .h{font-weight:800;text-align:center}
+.mini-cal .t{color:var(--ink-3);font-weight:700;font-variant-numeric:tabular-nums}
+.mini-cal .c{border-radius:8px;padding:4px 6px;min-height:26px;background:var(--bianco);border:1px dashed var(--linea);color:var(--ink-3)}
+.mini-cal .c.f{background:var(--pino-soft);border:0;border-left:3px solid var(--pino);color:var(--inchiostro);font-weight:700}
+.mini-cal .c.s{background:#E6F5EC;border:0;border-left:3px solid var(--wa);color:var(--inchiostro);font-weight:700}
+.live{display:flex;align-items:center;gap:8px;font-weight:800;color:var(--pino)}
+.live i{width:9px;height:9px;border-radius:50%;background:var(--ambra);position:relative}
+.live i::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid var(--ambra);animation:pulse 2s ease-in-out infinite}
+/* specifiche */
+.pre{background:var(--inchiostro);color:#CFE3D8;border-radius:18px;padding:18px 20px;font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12.5px;line-height:1.65;overflow-x:auto;white-space:pre;margin:0;tab-size:2}
+.pre-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:28px 0 10px}
+.pre-head h3{font-size:22px}
+.spec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+.spec-grid ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:14px;color:var(--ink-2)}
+.spec-grid ul b{color:var(--inchiostro)}
+.spec-grid h3{font-size:20px;margin-bottom:10px}
+td.mono,.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12px}
 /* Token più editoriali */
 .swatch i{height:72px;border-radius:16px}
 .sw-row .swatch:first-child{grid-column:span 2}
@@ -542,7 +594,7 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
 <nav class="topbar" aria-label="Indice">
   <span class="wm">Sara</span>
   <div class="tb">
-    <a href="#token">Token</a><a href="#mappa">Percorso</a><a href="#s0">0 Login</a><a href="#s1">1 Credito</a><a href="#s2">2 Wizard</a><a href="#s3">3 Oggi</a><a href="#s4">4 Agenda</a><a href="#s5">5 Inbox</a><a href="#s6">6 Clienti</a><a href="#s7">7 Canali</a><a href="#s8">8 Sara</a><a href="#s9">9 Messaggi</a><a href="#s10">10 Booking</a><a href="#s11">11 Stati</a><a href="#s12">12 Privacy</a><a href="#motore">Motore</a><a href="#gap">Gap</a><a href="#checkpoint">Checkpoint</a>
+    <a href="#token">Token</a><a href="#mappa">Percorso</a><a href="#s0">0 Login</a><a href="#s1">1 Credito</a><a href="#s2">2 Wizard</a><a href="#s3">3 Oggi</a><a href="#s4">4 Agenda</a><a href="#s5">5 Inbox</a><a href="#s6">6 Clienti</a><a href="#s7">7 Canali</a><a href="#s8">8 Sara</a><a href="#s9">9 Messaggi</a><a href="#s10">10 Booking</a><a href="#s11">11 Stati</a><a href="#s12">12 Privacy</a><a href="#s13">13 Dettagli</a><a href="#spec">Specifiche</a><a href="#motore">Motore</a><a href="#gap">Gap</a><a href="#checkpoint">Checkpoint</a>
   </div>
 </nav>
 
@@ -610,7 +662,8 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
         <li><a href="#s2" class="cta"><i>✓</i>Sara è pronta</a><span class="ar">→</span></li>
         <li><a href="#s7"><i>7</i>Collega canali</a><span class="ar">→</span></li>
         <li><a href="#s6"><i>6</i>Importa clienti</a><span class="ar">→</span></li>
-        <li><a href="#s1"><i>1</i>Prima ricarica</a></li>
+        <li><a href="#s1"><i>1</i>Prima ricarica</a><span class="ar">→</span></li>
+        <li><a href="#s13"><i>13</i>Prova Sara</a></li>
       </ol></div>
     <div class="lane"><h3>Ogni giorno<small>il titolare</small></h3>
       <ol class="steps">
@@ -625,7 +678,8 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
         <li><a href="#s8"><i>8</i>Sara</a><span class="ar">·</span></li>
         <li><a href="#s1"><i>1</i>Profilo e credito</a><span class="ar">·</span></li>
         <li><a href="#s11"><i>11</i>Stati e errori</a><span class="ar">·</span></li>
-        <li><a href="#s12"><i>12</i>Privacy e dati</a></li>
+        <li><a href="#s12"><i>12</i>Privacy e dati</a><span class="ar">·</span></li>
+        <li><a href="#s13"><i>13</i>Team, notifiche, ferie</a></li>
       </ol></div>
     <div class="lane"><h3>Il cliente finale<small>senza app</small></h3>
       <ol class="steps">
@@ -1582,6 +1636,330 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
   </div>
 </section>
 
+<!-- ================= 13 DETTAGLI ================= -->
+<section class="s" id="s13">
+  <div class="s-head"><span class="s-num">13</span><div><p class="eyebrow">Dettagli e casi limite</p><h2>Le cose piccole che fanno la differenza</h2><p>Come Sara impara, come si adatta al tipo di locale, chi lavora con Giulia, cosa suona sul telefono, e il valore della settimana in euro.</p></div></div>
+  <div class="row">
+    <div class="shot"><div class="phone"><div class="screen" data-app="sara">
+      <div class="body"><p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Sara</p>
+        <p class="t1">Sara non sapeva rispondere</p>
+        <p class="small">Rispondi una volta: da quel momento lo sa.</p>
+        <div style="background:var(--bianco);border:1.5px solid var(--pino);border-radius:16px;padding:12px;display:grid;gap:8px">
+          <div style="display:flex;gap:8px;align-items:center"><b style="flex:1">"Fate la cheratina sui capelli corti?"</b><span class="src am">3 volte</span></div>
+          <div class="input area focus" style="min-height:56px">Sì, anche sui corti. Dura circa 90 minuti e costa da € 60.|</div>
+          <button class="btn sm" style="width:100%">Insegna a Sara</button>
+        </div>
+        <div class="list">
+          <div class="li"><div class="tx"><b>"Avete il parcheggio per disabili?"</b><span>1 volta · telefono · ieri</span></div><svg class="i"><use href="#i-next"/></svg></div>
+          <div class="li"><div class="tx"><b>"Accettate i buoni regalo?"</b><span>2 volte · WhatsApp</span></div><svg class="i"><use href="#i-next"/></svg></div>
+          <div class="li"><div class="tx"><b>"Fate trucco sposa?"</b><span>1 volta · sito</span></div><svg class="i"><use href="#i-next"/></svg></div>
+        </div>
+        <p class="small">Nel frattempo Sara ha detto: "Chiedo a Giulia e ti faccio sapere".</p></div>
+    </div></div><p class="cap"><span class="n">13.1</span><b>Sara non sapeva</b>Le domande senza risposta diventano informazioni, senza scrivere prompt.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="none">
+      <div class="body">
+        <div class="spacer" style="flex:.2"></div>
+        <p class="t1">Prova Sara prima dei clienti</p>
+        <p class="muted">Fai finta di essere un cliente. Nessun costo per le prove.</p>
+        <div class="opt on"><div class="ic"><svg class="i"><use href="#i-tel"/></svg></div><div class="tx"><b>Chiamami adesso</b><span>Sara chiama il tuo cellulare 347 ••• 9921</span></div><span class="radio on"></span></div>
+        <div class="opt"><div class="ic"><svg class="i"><use href="#i-inbox"/></svg></div><div class="tx"><b>Scrivile qui in chat</b></div><span class="radio"></span></div>
+        <p class="lbl">Prova a chiedere</p>
+        <div class="chips"><span class="chip">"Avete posto sabato?"</span><span class="chip">"Quanto costa il colore?"</span><span class="chip">"Devo spostare l'appuntamento"</span></div>
+        <div class="spacer"></div>
+        <button class="btn">Chiamami adesso</button>
+        <p class="link">Salta, la provo dopo</p></div>
+    </div></div><p class="cap"><span class="n">13.2</span><b>Prova Sara</b>Alla fine del wizard e sempre da Sara: chiamata o chat di prova gratuita.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="inbox" data-nonav="1">
+      <div class="body">
+        <div style="display:flex;align-items:center;gap:8px"><svg class="i"><use href="#i-back"/></svg><span class="ini">SR</span><div><b>Sofia Romano</b><p class="small">Sito · oggi 16:20</p></div></div>
+        <div class="chat">
+          <div class="bub in">Quanto costa una piega?</div>
+          <div class="bub out" style="box-shadow:0 0 0 3px var(--ambra-soft),0 0 0 4.5px var(--ambra)">La piega costa € 18.<small>Sara · 16:20</small></div>
+        </div>
+        <div style="background:var(--bianco);border:1px solid var(--linea);border-radius:20px 20px 0 0;margin:auto -16px -24px;padding:16px;display:grid;gap:10px;box-shadow:0 -10px 24px -18px rgba(20,36,31,.4)">
+          <b style="font-size:15px">Cosa doveva dire Sara?</b>
+          <div class="input area focus">€ 18 senza lavaggio, € 22 con lavaggio e prodotti.|</div>
+          <div class="cb"><span class="box on" role="checkbox" aria-checked="true" tabindex="0"><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Aggiorna anche il listino in Prenotazioni</span></div>
+          <button class="btn">Salva: Sara lo userà da ora</button>
+        </div></div>
+    </div></div><p class="cap"><span class="n">13.3</span><b>Correggi Sara</b>Tieni premuto su una risposta, "Sara ha sbagliato", scrivi quella giusta.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="sara">
+      <div class="body"><p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Servizi</p>
+        <p class="t1">Colore</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div class="field"><label>Prezzo</label><div class="input">da € 55</div></div><div class="field"><label>Durata totale</label><div class="input">90 min</div></div></div>
+        <p class="lbl">Fasi</p>
+        <div class="phases"><span class="busy" style="flex:20">Applicazione<br>20′</span><span class="free" style="flex:40">Posa · Giulia libera<br>40′</span><span class="busy" style="flex:30">Risciacquo e piega<br>30′</span></div>
+        <div class="row-sw"><div class="tx"><b>Prenota altri durante la posa</b><span>Solo servizi da 30 min o meno</span></div><button class="sw" role="switch" aria-checked="true" aria-label="Posa"></button></div>
+        <div class="field"><label>Usa</label><div class="chips"><span class="chip on">Lavatesta · 1 di 2</span><span class="chip">Cabina</span></div></div>
+        <div class="field"><label>Pausa dopo</label><div class="seg"><span>0</span><span class="on">10 min</span><span>15 min</span></div></div></div>
+    </div></div><p class="cap"><span class="n">13.4</span><b>Tempi di posa</b>Fasi occupato/libero, risorse condivise, pausa di riordino.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="agenda">
+      <div class="body"><p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Agenda</p>
+        <p class="t1">Chiusure e orari speciali</p>
+        <div class="list">
+          <div class="li"><div class="tx"><b>Lun 8 dicembre · Immacolata</b><span>Festivo nazionale</span></div><span class="src">Chiuso</span></div>
+          <div class="li"><div class="tx"><b>Mer 24 dicembre · Vigilia</b><span>Orario ridotto</span></div><b style="font-size:12px">8:30–14:00</b></div>
+          <div class="li"><div class="tx"><b>25 – 26 dicembre</b><span>Natale e S. Stefano</span></div><span class="src">Chiuso</span></div>
+          <div class="li"><div class="tx"><b>Mar 6 gennaio · Epifania</b><span>Suggerito da Sara</span></div><button class="btn sm soft">Aggiungi</button></div>
+          <div class="li"><div class="tx"><b>Ferie · 10 – 24 agosto</b><span>Tutto il salone</span></div><span class="src">Chiuso</span></div>
+          <div class="li"><div class="tx"><b>Elena · 15 – 19 dicembre</b><span>Solo Elena</span></div><span class="src am">Assente</span></div>
+        </div>
+        <button class="btn soft sm" style="width:100%"><svg class="i"><use href="#i-plus"/></svg>Aggiungi chiusura</button>
+        <div class="note"><svg class="i"><use href="#i-info"/></svg><span>Nei giorni chiusi Sara lo dice e propone la prima data libera.</span></div></div>
+    </div></div><p class="cap"><span class="n">13.5</span><b>Ferie e festivi</b>Festivi italiani suggeriti, assenze per operatore.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="agenda">
+      <div class="body"><p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Sabato 28 novembre</p>
+        <p class="t1">Sabato è pieno</p>
+        <p class="muted">3 clienti in lista d'attesa. Se si libera un posto, Sara scrive al primo.</p>
+        <div class="alert green"><svg class="i"><use href="#i-check"/></svg><div class="tx"><b>Si è liberato 11:00 con Elena</b>Paolo Amato ha disdetto. Sara ha scritto a Rosa Califano · aspetta 15 min.</div></div>
+        <div class="list">
+          <div class="li"><span class="ini">RC</span><div class="tx"><b>Rosa Califano</b><span>Piega · qualsiasi ora</span></div><span class="src wa">Avvisata</span></div>
+          <div class="li"><span class="ini">AE</span><div class="tx"><b>Antonio Esposito</b><span>Taglio uomo · dopo le 15</span></div></div>
+          <div class="li"><span class="ini">SR</span><div class="tx"><b>Sofia Romano</b><span>Piega · mattina</span></div></div>
+        </div>
+        <div class="note"><svg class="i"><use href="#i-info"/></svg><span>No-show: dopo 2 assenze Sara chiede conferma il giorno prima. Paolo è a 1.</span></div></div>
+    </div></div><p class="cap"><span class="n">13.6</span><b>Lista d'attesa e no-show</b>Gli slot liberati si riempiono da soli.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="oggi" data-biz="Trattoria Da Peppe" data-av="P">
+      <div class="body">
+        <div><p class="small">Venerdì 27 novembre · cena</p><p class="t1">Stasera 42 coperti su 60</p></div>
+        <div class="seg"><span class="on">Primo turno 19:30</span><span>Secondo 21:30</span></div>
+        <div class="list">
+          <div class="li"><span class="time">19:30</span><div class="tx"><b>Famiglia Russo · 6</b><span>Dehors · seggiolone · compleanno</span></div><span class="src wa">da Sara</span></div>
+          <div class="li"><span class="time">19:45</span><div class="tx"><b>Ferrara · 2</b><span>Sala · celiaco, avvisata cucina</span></div><span class="src">Telefono</span></div>
+          <div class="li"><span class="time">20:00</span><div class="tx"><b>Tavolo aziendale · 12</b><span>Menu fisso · caparra pagata</span></div><span class="src am">Caparra</span></div>
+          <div class="li"><span class="time">20:15</span><div class="tx"><b>Gallo · 4</b><span>Sala</span></div><span class="src wa">da Sara</span></div>
+        </div>
+        <div class="note"><svg class="i"><use href="#i-sara"/></svg><span>Per i ristoranti Sara chiede persone, orario, sala o dehors e allergie. Oltre 8 persone passa a te.</span></div></div>
+    </div></div><p class="cap"><span class="n">13.7</span><b>Variante ristorante</b>Il tipo scelto al passo 1 cambia agenda e domande di Sara: coperti, turni, tavoli.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="">
+      <div class="body"><p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Profilo</p>
+        <p class="t1">Il tuo team</p>
+        <div class="list">
+          <div class="li"><span class="av" style="width:34px;height:34px">G</span><div class="tx"><b>Giulia Marino · tu</b><span>Titolare · vede tutto</span></div></div>
+          <div class="li"><span class="ini">MA</span><div class="tx"><b>Marco</b><span>Collaboratore · sua agenda e sue chat</span></div><svg class="i"><use href="#i-next"/></svg></div>
+          <div class="li"><span class="ini a">EL</span><div class="tx"><b>Elena</b><span>Invito inviato via WhatsApp</span></div><span class="src am">In attesa</span></div>
+        </div>
+        <p class="lbl">Cosa vedono i collaboratori</p>
+        <div>
+          <div class="row-sw"><div class="tx"><b>Agenda di tutti</b></div><button class="sw" role="switch" aria-checked="true" aria-label="Agenda"></button></div>
+          <div class="row-sw"><div class="tx"><b>Incassi e credito</b></div><button class="sw" role="switch" aria-checked="false" aria-label="Incassi"></button></div>
+          <div class="row-sw"><div class="tx"><b>Rispondere ai clienti</b><span>Solo ai propri</span></div><button class="sw" role="switch" aria-checked="true" aria-label="Rispondere"></button></div>
+        </div>
+        <button class="btn">Invita un collaboratore</button></div>
+    </div></div><p class="cap"><span class="n">13.8</span><b>Team</b>Titolare e collaboratori con permessi semplici, invito via WhatsApp.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="">
+      <div class="body"><p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Profilo</p>
+        <p class="t1">Notifiche</p>
+        <div>
+          <div class="row-sw"><div class="tx"><b>Sara ti passa un cliente</b><span>Sempre, con suono</span></div><button class="sw" role="switch" aria-checked="true" aria-label="Handoff"></button></div>
+          <div class="row-sw"><div class="tx"><b>Chiamata persa</b></div><button class="sw" role="switch" aria-checked="true" aria-label="Persa"></button></div>
+          <div class="row-sw"><div class="tx"><b>Nuova prenotazione</b><span>Riepilogo alle 20:00</span></div><button class="sw" role="switch" aria-checked="true" aria-label="Prenotazione"></button></div>
+          <div class="row-sw"><div class="tx"><b>Credito sotto € 5</b></div><button class="sw" role="switch" aria-checked="true" aria-label="Credito"></button></div>
+        </div>
+        <div class="field"><label>Silenzio</label><div class="input">Dalle 20:30 alle 8:00 · tranne "Sara ti passa un cliente"</div></div>
+        <div class="field"><label>Se non rispondi dopo "Passa a me", Sara riprende dopo</label><div class="seg"><span>5 min</span><span class="on">15 min</span><span>30 min</span><span>Mai</span></div></div></div>
+    </div></div><p class="cap"><span class="n">13.9</span><b>Notifiche</b>Cosa suona, quando tacere, quando Sara riprende la conversazione.</p></div>
+    <div class="shot"><div class="phone"><div class="screen lock">
+      <div class="notch"><span>10:42</span><i></i><span>5G</span></div>
+      <div class="body" style="gap:8px">
+        <p class="lk-date">Giovedì 26 novembre</p>
+        <p class="lk-time">10:42</p>
+        <div class="nt"><span class="h"><i>S</i>SARA<em>ora</em></span><b>Francesca Russo chiede di te</b><span>"Vorrei parlare con Giulia per il colore" · WhatsApp</span></div>
+        <div class="nt"><span class="h"><i>S</i>SARA<em>10:12</em></span><b>Chiamata persa · 333 412 8890</b><span>Tocca per richiamare con Sara</span></div>
+        <div class="nt"><span class="h"><i>S</i>SARA<em>09:58</em></span><b>Nuova prenotazione</b><span>Luca Ferrara · Taglio uomo · ven 15:00 · Marco</span></div>
+      </div>
+    </div></div><p class="cap"><span class="n">13.10</span><b>Notifiche sul telefono</b>Titolo = chi e cosa; testo = dove. Un tocco apre l'azione giusta.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="oggi">
+      <div class="body">
+        <p class="small">Settimana 17 – 23 novembre</p>
+        <p class="t1">La tua settimana con Sara</p>
+        <div><p class="big-fig">€ 640</p><p class="small">di appuntamenti presi mentre eri occupata</p></div>
+        <div class="stat2">
+          <div><b>47</b><span>chiamate risposte</span></div>
+          <div><b>19</b><span>prenotazioni da Sara</span></div>
+          <div><b>3</b><span>no-show evitati</span></div>
+          <div><b>2 h 40</b><span>al telefono risparmiate</span></div>
+        </div>
+        <div class="kv"><span>Sara ti è costata</span><b>€ 14,60</b></div>
+        <div class="row-sw"><div class="tx"><b>Ricevilo ogni lunedì</b><span>Via email e notifica</span></div><button class="sw" role="switch" aria-checked="true" aria-label="Riepilogo"></button></div></div>
+    </div></div><p class="cap"><span class="n">13.11</span><b>Riepilogo settimanale</b>Il valore in euro, accanto al costo. È ciò che fa ricaricare.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="inbox">
+      <div class="offline"><svg class="i"><use href="#i-off"/></svg>Sei offline. Sara continua a rispondere ai clienti.</div>
+      <div class="body">
+        <p class="t1">Inbox</p>
+        <p class="small">Dati aggiornati alle 10:42</p>
+        <div class="list">
+          <div class="li"><span class="ini a">FR</span><div class="tx"><b>Francesca Russo</b><span>Vorrei parlare con Giulia per il colore</span></div><span class="src am">Da te</span></div>
+          <div class="li"><span class="ini">LF</span><div class="tx"><b>Luca Ferrara</b><span>Prenotato taglio uomo ven 15:00</span></div></div>
+        </div>
+        <p class="lbl">In caricamento</p>
+        <div class="li"><span class="sk" style="width:34px;height:34px;border-radius:50%"></span><div class="tx" style="display:grid;gap:6px"><span class="sk" style="height:11px;width:70%"></span><span class="sk" style="height:9px;width:90%"></span></div></div>
+        <div class="li"><span class="sk" style="width:34px;height:34px;border-radius:50%"></span><div class="tx" style="display:grid;gap:6px"><span class="sk" style="height:11px;width:55%"></span><span class="sk" style="height:9px;width:80%"></span></div></div>
+      </div>
+    </div></div><p class="cap"><span class="n">13.12</span><b>Offline e caricamento</b>Rassicura: Sara lavora anche se il telefono di Giulia no.</p></div>
+    <div class="shot"><div class="phone"><div class="screen" data-app="">
+      <div class="body"><p class="small" style="display:flex;align-items:center;gap:4px"><svg class="i"><use href="#i-back"/></svg>Credito</p>
+        <div class="spacer" style="flex:.2"></div>
+        <div class="big-ok red"><svg class="i"><use href="#i-wallet"/></svg></div>
+        <p class="t1">La carta non è passata</p>
+        <p class="muted">La banca ha rifiutato € 20 su Visa •••• 4821. Di solito è il limite giornaliero o la carta scaduta.</p>
+        <div class="alert"><svg class="i"><use href="#i-info"/></svg><div class="tx"><b>Sara resta online</b>Hai ancora € 3,10 di credito, circa 15 minuti.</div></div>
+        <div class="spacer"></div>
+        <button class="btn">Usa un'altra carta</button>
+        <p class="link">Paga con Satispay</p></div>
+    </div></div><p class="cap"><span class="n">13.13</span><b>Pagamento rifiutato</b>Causa probabile, cosa succede a Sara, due alternative.</p></div>
+  </div>
+  <h3 class="sub-h">Tablet alla reception <small>iPad orizzontale, sempre acceso al bancone</small></h3>
+  <div class="tab-wrap"><div class="tablet"><div class="tab-in">
+    <div class="ah" style="padding:12px 18px"><div class="brand"><span class="wm" style="font-size:26px">Sara</span><span class="biz">Salone Nova</span></div><div class="ah-r" style="gap:8px"><span class="status on"><span class="dot"></span>Online</span><span class="wallet"><svg class="i" style="width:12px;height:12px"><use href="#i-wallet"/></svg>€ 18,40</span><span class="av">G</span></div></div>
+    <div class="tab-tabs"><a class="act" href="#s3">Oggi</a><a href="#s4">Agenda</a><a href="#s5">Inbox</a><a href="#s6">Clienti</a><a href="#s7">Canali</a><a href="#s8">Sara</a></div>
+    <div class="tab-grid">
+      <div class="tab-col">
+        <p class="t2">Giovedì 26 · in salone</p>
+        <div class="mini-cal">
+          <span></span><span class="h">Giulia</span><span class="h">Marco</span><span class="h">Elena</span>
+          <span class="t">09:00</span><span class="c f">Rosa C.</span><span class="c">libero</span><span class="c f">Chiara D.</span>
+          <span class="t">10:00</span><span class="c">libero</span><span class="c f">Antonio E.</span><span class="c s">Anna C.</span>
+          <span class="t">11:00</span><span class="c s">Martina G. · colore</span><span class="c">libero</span><span class="c">libero</span>
+          <span class="t">12:00</span><span class="c s">↳ posa</span><span class="c s">Paolo A.</span><span class="c">pausa</span>
+          <span class="t">13:00</span><span class="c">pausa</span><span class="c">pausa</span><span class="c f">Francesca R.</span>
+          <span class="t">14:00</span><span class="c">libero</span><span class="c">libero</span><span class="c s">Sofia R.</span>
+        </div>
+      </div>
+      <div class="tab-col">
+        <p class="t2">Chi arriva</p>
+        <div class="list">
+          <div class="li"><span class="time">10:00</span><div class="tx"><b>Antonio Esposito</b><span>Taglio uomo · Marco</span></div><span class="src">Arrivato</span></div>
+          <div class="li"><span class="time">10:00</span><div class="tx"><b>Anna Coppola</b><span>Piega · Elena · nuova</span></div><button class="btn sm">Arrivata</button></div>
+          <div class="li"><span class="time">11:00</span><div class="tx"><b>Martina Gallo</b><span>Colore · Giulia</span></div><button class="btn sm soft">Arrivata</button></div>
+          <div class="li"><span class="time">12:15</span><div class="tx"><b>Paolo Amato</b><span>Taglio uomo · Marco</span></div><button class="btn sm soft">Arrivato</button></div>
+        </div>
+        <button class="btn sm ghost" style="width:100%">Cliente senza appuntamento</button>
+      </div>
+      <div class="tab-col">
+        <p class="live"><i></i>Sara è al telefono · 0:41</p>
+        <p class="small">333 412 8890 · nuovo cliente</p>
+        <div class="chat">
+          <div class="bub out">Domani alle 10:30 Giulia è libera. Va bene?</div>
+          <div class="bub in">Perfetto, mi chiamo Valeria Rizzo.</div>
+          <div class="bub out">Grazie Valeria, ti segno per un taglio donna.</div>
+        </div>
+        <button class="btn sm cta" style="width:100%">Prendi la chiamata</button>
+        <p class="lbl">Da te · 1</p>
+        <div class="alert"><svg class="i"><use href="#i-hand"/></svg><div class="tx"><b>Francesca Russo</b>Domanda sul colore</div></div>
+      </div>
+    </div>
+  </div></div></div>
+  <p class="cap" style="margin-top:12px"><span class="n">13.14</span><b>Reception</b>Agenda del giorno, arrivi con un tocco, Sara in diretta con "Prendi la chiamata" per trasferire a chi è al bancone.</p>
+</section>
+
+<!-- ================= SPECIFICHE ================= -->
+<section class="s" id="spec">
+  <div class="s-head"><span class="s-num">{ }</span><div><p class="eyebrow">Per lo sviluppo</p><h2>Specifiche per Cursor</h2><p>Questa pagina è il riferimento visivo. Qui sotto ci sono token, componenti, route, modello dati e regole dei testi, da copiare nel progetto. Nel mock header e barra in basso sono generati da uno script; nell'app sono componenti condivisi.</p></div></div>
+
+  <div class="pre-head"><h3>Token CSS</h3><button class="btn sm soft" data-copy="#tok-css"><svg class="i"><use href="#i-copy"/></svg>Copia</button></div>
+  <pre class="pre" id="tok-css">/* Sara · design token */
+:root {
+  /* colore */
+  --pino: #1F5C4A;        /* primario: bottoni, testo brand, stato online */
+  --pino-2: #2B7660;      /* hover, puntino online */
+  --pino-soft: #DCEAE2;   /* sfondi selezionati, chip attivi soft */
+  --pino-tint: #EAF2ED;   /* note, segmented, righe tabelle */
+  --ambra: #D97706;       /* UNA sola CTA per schermata */
+  --ambra-ink: #9A5404;   /* testo su ambra-soft */
+  --ambra-soft: #FCEFD9;  /* avvisi "serve te" */
+  --inchiostro: #14241F;  /* testo */
+  --ink-2: #44584F;       /* testo secondario */
+  --ink-3: #74867E;       /* etichette, meta */
+  --nebbia: #EEF4F0;      /* sfondo app */
+  --foam: #FAFCFB;        /* superfici */
+  --bianco: #FFFFFF;      /* campi, liste */
+  --linea: #D3E1D8;       /* bordi, divisori */
+  --rosso: #B42318;  --rosso-soft: #FCEBE8;   /* solo errori e stati */
+  --wa: #1F8A4C;     /* solo etichetta WhatsApp */
+
+  /* tipografia */
+  --f-display: "Fraunces", Georgia, serif;     /* brand, titoli schermata */
+  --f-ui: "Manrope", system-ui, sans-serif;    /* tutto il resto */
+
+  /* forma */
+  --r-pill: 999px;   /* bottoni, chip, switch */
+  --r-card: 18px;    /* opzioni, blocchi */
+  --r-input: 14px;
+  --tap: 44px;       /* area minima di tocco */
+
+  /* movimento */
+  --ease: cubic-bezier(.2,.7,.2,1);
+  --t-fade: 700ms;   /* fade-up ingresso */
+  --t-pulse: 2.4s;   /* puntino online */
+}</pre>
+  <div class="pre-head"><h3>Tailwind</h3><button class="btn sm soft" data-copy="#tok-tw"><svg class="i"><use href="#i-copy"/></svg>Copia</button></div>
+  <pre class="pre" id="tok-tw">// tailwind.config.js
+module.exports = {
+  theme: {
+    extend: {
+      colors: {
+        pino: { DEFAULT: "#1F5C4A", 2: "#2B7660", soft: "#DCEAE2", tint: "#EAF2ED" },
+        ambra: { DEFAULT: "#D97706", ink: "#9A5404", soft: "#FCEFD9" },
+        inchiostro: "#14241F", ink2: "#44584F", ink3: "#74867E",
+        nebbia: "#EEF4F0", foam: "#FAFCFB", linea: "#D3E1D8",
+        rosso: { DEFAULT: "#B42318", soft: "#FCEBE8" }, wa: "#1F8A4C",
+      },
+      fontFamily: {
+        display: ["Fraunces", "Georgia", "serif"],
+        ui: ["Manrope", "system-ui", "sans-serif"],
+      },
+      fontSize: {
+        "d-xl": ["64px", "0.9"], "d-lg": ["38px", "1"], "d-md": ["24px", "1.12"], "d-sm": ["18px", "1.2"],
+        "ui-md": ["15px", "1.55"], "ui": ["13.5px", "1.45"], "ui-sm": ["12px", "1.4"], "label": ["10.5px", "1.2"],
+      },
+      borderRadius: { pill: "999px", card: "18px", input: "14px" },
+      keyframes: {
+        fadeUp: { from: { transform: "translateY(14px)", opacity: 0 }, to: { transform: "none", opacity: 1 } },
+        pulse: { "0%,100%": { transform: "scale(.85)", opacity: .45 }, "50%": { transform: "scale(1.15)", opacity: 0 } },
+      },
+      animation: { "fade-up": "fadeUp .7s cubic-bezier(.2,.7,.2,1) both", "soft-pulse": "pulse 2.4s ease-in-out infinite" },
+    },
+  },
+};</pre>
+
+  <h3 class="sub-h">Componenti</h3>
+  <div class="tbl-wrap"><table><thead><tr><th>Componente</th><th>Varianti</th><th>Stati</th><th>Regole</th></tr></thead><tbody><tr><td><b>Bottone</b></td><td>primario pino · <b>CTA ambra</b> · ghost · soft · danger · sm</td><td>default, premuto (scala .98), disabilitato (40%), caricamento (spinner + testo)</td><td>Sempre pill. Etichetta = verbo. Una sola CTA ambra per schermata, in basso.</td></tr><tr><td><b>Switch</b></td><td>normale 50×30 · grande 58×34</td><td>on, off, disabilitato</td><td>Mai checkbox per impostazioni immediate. Salva subito, senza "Salva".</td></tr><tr><td><b>Checkbox</b></td><td>—</td><td>spuntato, vuoto, errore</td><td>Solo per consensi e conferme. Mai pre-spuntata per marketing.</td></tr><tr><td><b>Campo</b></td><td>testo · area · con icona · bloccato (lucchetto)</td><td>default, focus (anello pino), errore (rosso + messaggio sotto)</td><td>Etichetta sopra, sempre visibile. Esempio corretto nel messaggio d'errore.</td></tr><tr><td><b>Chip</b></td><td>filtro · selezione · canale WA</td><td>on, off</td><td>Su più righe, mai scroll orizzontale nascosto.</td></tr><tr><td><b>Segmented</b></td><td>2–4 opzioni</td><td>selezionato</td><td>Per scelte esclusive brevi (anticipo, tono, turno).</td></tr><tr><td><b>Opzione</b></td><td>con icona · con radio</td><td>selezionata (bordo pino + alone)</td><td>Per le scelte importanti a schermo intero (canali, metodo).</td></tr><tr><td><b>Avviso</b></td><td>ambra "serve te" · rosso errore · verde fatto</td><td>—</td><td>Titolo = cosa. Testo = perché. Azione opzionale a capo.</td></tr><tr><td><b>Riga lista</b></td><td>orario · avatar · etichetta</td><td>premuta</td><td>Divisori, non card. Testo troncato con puntini su una riga.</td></tr><tr><td><b>OTP</b></td><td>6 celle</td><td>vuota, piena, errore</td><td>Incolla da SMS; autoavanzamento; "rinvia" a tempo.</td></tr><tr><td><b>Bolla chat</b></td><td>cliente · Sara (pino) · titolare (ambra-soft)</td><td>—</td><td>L'autore si capisce dal colore senza leggere.</td></tr><tr><td><b>Header app</b></td><td>—</td><td>Online / Pausa / credito basso</td><td>Sempre: Sara · attività · stato · credito · avatar. Stato tocca = pausa.</td></tr><tr><td><b>Barra in basso</b></td><td>6 voci</td><td>attiva (pillola pino-soft)</td><td>Oggi · Agenda · Inbox · Clienti · Canali · Sara. Etichette sempre visibili.</td></tr></tbody></table></div>
+  <h3 class="sub-h">Route</h3>
+  <div class="tbl-wrap"><table><thead><tr><th>Route</th><th>Schermata</th><th>Ref.</th></tr></thead><tbody><tr><td><span class="mono">/accedi</span></td><td>Login Google o email</td><td>0.1</td></tr><tr><td><span class="mono">/accedi/controlla</span></td><td>Link inviato</td><td>0.2</td></tr><tr><td><span class="mono">/benvenuto</span></td><td>Primo accesso e consensi</td><td>0.3</td></tr><tr><td><span class="mono">/setup/1 … /setup/6</span></td><td>Wizard</td><td>2.1–2.6</td></tr><tr><td><span class="mono">/setup/pronta</span></td><td>Sara è pronta + Prova Sara</td><td>2.7, 13.2</td></tr><tr><td><span class="mono">/oggi</span></td><td>Home</td><td>3</td></tr><tr><td><span class="mono">/oggi/settimana</span></td><td>Riepilogo settimanale</td><td>13.11</td></tr><tr><td><span class="mono">/agenda · /agenda/nuovo · /agenda/chiusure · /agenda/attesa</span></td><td>Agenda, nuovo, ferie, lista d'attesa</td><td>4, 13.5, 13.6</td></tr><tr><td><span class="mono">/inbox · /inbox/:id</span></td><td>Lista, conversazione, chiamata, richiamo</td><td>5</td></tr><tr><td><span class="mono">/clienti · /clienti/importa · /clienti/:id · /clienti/:id/memoria</span></td><td>Rubrica, import, scheda, memoria</td><td>6</td></tr><tr><td><span class="mono">/canali · /canali/whatsapp/* · /canali/telefono/* · /canali/sito</span></td><td>Canali e flussi</td><td>7</td></tr><tr><td><span class="mono">/sara · /sara/presentazione · /sara/da-imparare · /sara/servizi/:id</span></td><td>Personalità, saluto, domande, servizi</td><td>8, 13.1, 13.4</td></tr><tr><td><span class="mono">/messaggi · /messaggi/campagna</span></td><td>Promemoria, campagna</td><td>9</td></tr><tr><td><span class="mono">/profilo · /profilo/credito · /profilo/team · /profilo/notifiche · /profilo/privacy</span></td><td>Profilo e impostazioni</td><td>1, 12, 13.8, 13.9</td></tr><tr><td><span class="mono">/p/:slug · /p/:slug/privacy</span></td><td>Pagina pubblica di prenotazione e informativa (senza login)</td><td>10, 12.2</td></tr></tbody></table></div>
+  <h3 class="sub-h">Modello dati</h3>
+  <div class="tbl-wrap"><table><thead><tr><th>Entità</th><th>Campi principali</th><th>Note</th></tr></thead><tbody><tr><td><b>Attività</b></td><td>nome, tipo (salone · studio · ristorante · negozio), indirizzo, orari, chiusure[], ragione sociale, P.IVA, SDI, slug</td><td>Una Sara per attività.</td></tr><tr><td><b>Persona del team</b></td><td>nome, ruolo (titolare · collaboratore), servizi[], orari, assenze[], permessi</td><td>Accesso via invito.</td></tr><tr><td><b>Servizio</b></td><td>nome, prezzo, fasi[{durata, occupato: sì/no}], risorse[], pausa dopo, operatori[]</td><td>Le fasi generano gli slot liberi durante la posa.</td></tr><tr><td><b>Appuntamento</b></td><td>cliente, operatore, servizio, inizio, fine, stato (confermato · da confermare · arrivato · no-show · annullato), origine (Sara · manuale · pagina), canale</td><td>Blocco dello slot durante la prenotazione.</td></tr><tr><td><b>Cliente</b></td><td>nome, cognome, telefono E.164, email, note, preferenze, usa storico (sì/no), ultima visita, no-show</td><td>Unico per telefono dentro l'attività.</td></tr><tr><td><b>Consenso</b></td><td>cliente, tipo (promemoria · offerte), valore, fonte, testo mostrato, data</td><td>Storico, mai sovrascritto.</td></tr><tr><td><b>Conversazione</b></td><td>cliente, canale (telefono · WhatsApp · sito), stato (Sara · titolare · risolta), passata a te alle, ripresa automatica</td><td>—</td></tr><tr><td><b>Messaggio</b></td><td>autore (cliente · Sara · titolare), testo, audio, trascrizione, durata, costo</td><td>Trascrizioni cancellate dopo 90 giorni.</td></tr><tr><td><b>Domanda senza risposta</b></td><td>testo, volte, ultima, risposta, stato</td><td>Risposta → informazione per Sara.</td></tr><tr><td><b>Canale</b></td><td>tipo, stato (attivo · da collegare · offline · spento), numero, modalità telefono (nuovo · mio · solo richiami)</td><td>—</td></tr><tr><td><b>Movimento di credito</b></td><td>tipo (ricarica · chiamata · messaggio · canone), importo €, quantità, data</td><td>Saldo = somma.</td></tr><tr><td><b>Campagna</b></td><td>segmento, destinatari, esclusi senza consenso, testo, canale, costo stimato, invio</td><td>—</td></tr></tbody></table></div>
+  <h3 class="sub-h">Regole</h3>
+  <div class="spec-grid">
+    <div><h3>Testi</h3><ul>
+      <li>Si dà del <b>tu</b>. Sara è al femminile.</li>
+      <li>Date: <b>giovedì 26 novembre</b>, corta <b>Gio 26 nov</b>. Ore <b>09:30</b>, 24 h.</li>
+      <li>Euro: <b>€ 18,40</b> con spazio e virgola. Migliaia: <b>1.240</b>.</li>
+      <li>Telefoni: <b>333 412 8890</b>, fissi <b>089 223 4471</b>; salvati in E.164.</li>
+      <li>Bottoni = verbo che dice cosa succede: "Ricarica", "Invia codice", "Passa a me".</li>
+      <li>Errori: cosa è successo, perché, come rimediare. Niente scuse, niente codici.</li>
+      <li>Mai in UI: prompt, agente, LLM, API, webhook, SIP, trunk, tenant, token.</li>
+    </ul></div>
+    <div><h3>Interazione</h3><ul>
+      <li>Una domanda o un compito per schermata.</li>
+      <li>Una sola CTA ambra per schermata; il resto pino o ghost.</li>
+      <li>Gli switch salvano subito e mostrano "Salvato" per 1,5 s.</li>
+      <li>Prima di spendere credito, sempre la stima in €.</li>
+      <li>Azioni distruttive: conferma dentro la pagina con cosa verrà perso.</li>
+      <li>Aree di tocco minimo 44 px; testo minimo 11 px.</li>
+      <li>Movimento: fade-up 700 ms all'ingresso, pulse sul puntino online; niente con "riduci movimento".</li>
+    </ul></div>
+    <div><h3>Layout</h3><ul>
+      <li><b>Telefono</b> (≤ 600 px): header + contenuto + barra in basso.</li>
+      <li><b>Tablet</b> (600–1100 px, orizzontale): tre colonne come in 13.14.</li>
+      <li><b>Desktop</b> (≥ 1100 px): barra laterale come in 4.1, contenuto a griglia.</li>
+      <li>Margini laterali 16 px; spaziatura 4 · 8 · 12 · 16 · 24 · 32.</li>
+      <li>Contrasto AA su tutto il testo; etichette per lettori di schermo su icone e switch.</li>
+      <li>Tema chiaro come base. Modalità scura: da decidere, mai "console".</li>
+    </ul></div>
+  </div>
+</section>
+
 <!-- ================= MOTORE ================= -->
 <section class="s" id="motore">
   <div class="s-head"><span class="s-num">⚙</span><div><p class="eyebrow">Dietro le quinte</p><h2>Cosa non vede l'utente</h2><p>Ogni parola dell'interfaccia corrisponde a un pezzo del motore. Il titolare vede la colonna di sinistra; il team gestisce quella di destra.</p></div></div>
@@ -1625,6 +2003,13 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
       <tr><td><b>Memoria e riconoscimento clienti</b></td><td><span class="p1">P1</span></td><td>Parziale</td><td class="ok">Pronta (6.4, 6.5)</td><td class="todo">Da collegare</td></tr>
       <tr><td><b>Import clienti esistenti</b></td><td><span class="p1">P1</span></td><td>Standard</td><td class="ok">Pronta (6.3)</td><td class="no">Non iniziato</td></tr>
       <tr><td><b>Fatturazione elettronica (SDI)</b></td><td><span class="p1">P1</span></td><td>Standard</td><td class="todo">Solo dati al passo 2.6</td><td class="no">Non iniziato</td></tr>
+      <tr><td><b>Domande senza risposta, correggi Sara</b></td><td><span class="p1">P1</span></td><td>Raro</td><td class="ok">Pronta (13.1, 13.3)</td><td class="no">Non iniziato</td></tr>
+      <tr><td><b>Tempi di posa e risorse</b></td><td><span class="p1">P1</span></td><td>Parziale</td><td class="ok">Pronta (13.4)</td><td class="no">Non iniziato</td></tr>
+      <tr><td><b>Team e permessi</b></td><td><span class="p1">P1</span></td><td>Standard</td><td class="ok">Pronta (13.8)</td><td class="no">Non iniziato</td></tr>
+      <tr><td><b>Variante ristorante</b></td><td><span class="p1">P1</span></td><td>Standard</td><td class="todo">Una schermata (13.7)</td><td class="no">Non iniziato</td></tr>
+      <tr><td><b>Riepilogo settimanale in €</b></td><td><span class="p1">P1</span></td><td>Raro</td><td class="ok">Pronta (13.11)</td><td class="no">Non iniziato</td></tr>
+      <tr><td><b>Lista d'attesa e no-show</b></td><td><span class="p2">P2</span></td><td>Diffuso</td><td class="ok">Pronta (13.6)</td><td class="no">Non iniziato</td></tr>
+      <tr><td><b>Tablet reception</b></td><td><span class="p2">P2</span></td><td>Raro</td><td class="ok">Pronta (13.14)</td><td class="no">Non iniziato</td></tr>
       <tr><td><b>Accesso con Google</b></td><td><span class="p2">P2</span></td><td>Standard</td><td class="ok">Pronta (0.1)</td><td class="todo">Da collegare</td></tr>
       <tr><td><b>Italiano nativo, prefissi e operatori IT</b></td><td><span class="dx">Differenza</span></td><td>Raro</td><td class="ok">Pronta</td><td class="todo">Voce da tarare</td></tr>
       <tr><td><b>WhatsApp-first</b></td><td><span class="dx">Differenza</span></td><td>Parziale</td><td class="ok">Pronta (7)</td><td class="todo">Da collegare</td></tr>
@@ -1638,13 +2023,15 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
   <div>
     <p class="eyebrow" style="color:#F7C98A">Checkpoint · 26 novembre 2026</p>
     <h2>UI completa da mostrare;<br><em>backend ancora da collegare.</em></h2>
-    <p>Tutte le schermate del percorso titolare e cliente sono disegnate con copy reale: 13 aree, oltre 50 schermate, stati di errore inclusi. Prossimo passo: collegare i tre P0 al motore esistente.</p>
+    <p>Tutte le schermate del percorso titolare e cliente sono disegnate con copy reale: 14 aree, oltre 65 schermate, più le specifiche per lo sviluppo, stati di errore inclusi. Prossimo passo: collegare i tre P0 al motore esistente.</p>
   </div>
   <ul>
     <li><span class="k y">UI</span><span><b>Login, wizard, Oggi, Agenda, Inbox, Clienti</b> · pronte</span></li>
     <li><span class="k y">UI</span><span><b>Canali: WhatsApp, Telefono, Widget</b> · flussi completi con errori</span></li>
     <li><span class="k y">UI</span><span><b>Sara, Messaggi, Booking, Credito</b> · pronte</span></li>
     <li><span class="k y">UI</span><span><b>Google, privacy, consensi, memoria clienti</b> · pronte</span></li>
+    <li><span class="k y">UI</span><span><b>Sara impara, tempi di posa, team, notifiche, tablet</b> · pronte</span></li>
+    <li><span class="k y">Spec</span><span><b>Token, componenti, route, modello dati</b> · pronte per Cursor</span></li>
     <li><span class="k n">Da fare</span><span><b>Agenda e Inbox su dati reali</b> · P0</span></li>
     <li><span class="k n">Da fare</span><span><b>Registro consensi e cancellazione</b> · P0, con verifica legale</span></li>
     <li><span class="k n">Da fare</span><span><b>Handoff dall'agente vocale e WhatsApp</b> · P0</span></li>
@@ -1661,8 +2048,8 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
   function header(s){
     var off=s.dataset.status==="off", w=s.dataset.wallet;
     var wallet=w==="0"?'<span class="wallet low">€ 0,00</span>':'<span class="wallet"><svg class="i" style="width:12px;height:12px"><use href="#i-wallet"/></svg>€ 18,40</span>';
-    return '<header class="ah"><div class="brand"><span class="wm">Sara</span><span class="biz">Salone Nova</span></div><div class="ah-r">'+
-      '<button class="status '+(off?'off':'on')+'" data-toggle-status title="Tocca per cambiare"><span class="dot"></span>'+(off?'Pausa':'Online')+'</button>'+wallet+'<span class="av">G</span></div></header>';
+    return '<header class="ah"><div class="brand"><span class="wm">Sara</span><span class="biz">'+(s.dataset.biz||'Salone Nova')+'</span></div><div class="ah-r">'+
+      '<button class="status '+(off?'off':'on')+'" data-toggle-status title="Tocca per cambiare"><span class="dot"></span>'+(off?'Pausa':'Online')+'</button>'+wallet+'<span class="av">'+(s.dataset.av||'G')+'</span></div></header>';
   }
   function nav(active){
     return '<nav class="nav" aria-label="Navigazione app">'+NAV.map(function(n){return '<a href="'+n[2]+'"'+(n[0]===active?' class="act"':'')+'><svg class="i"><use href="#i-'+n[0]+'"/></svg><span>'+n[1]+'</span></a>';}).join('')+'</nav>';
@@ -1691,7 +2078,7 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
     var h=e.target.closest('[data-handoff]');
     if(h){var mine=h.dataset.mine==="1";h.dataset.mine=mine?"0":"1";h.textContent=mine?'Passa a me':'Ridai a Sara';h.classList.toggle('cta',mine);h.classList.toggle('ghost',!mine);return;}
     var c=e.target.closest('[data-copy]');
-    if(c){var t=c.getAttribute('data-copy');try{navigator.clipboard.writeText(t).then(function(){flash(c)},function(){});}catch(_){}}
+    if(c){var t=c.getAttribute('data-copy'); if(t&&t.charAt(0)==='#'){var el=document.querySelector(t); t=el?el.textContent:'';}try{navigator.clipboard.writeText(t).then(function(){flash(c)},function(){});}catch(_){}}
   });
   function flash(el){var o=el.innerHTML;el.textContent='Copiato';setTimeout(function(){el.innerHTML=o},1400);}
 
@@ -1752,6 +2139,8 @@ section.s:nth-of-type(odd){background:var(--foam);box-shadow:0 0 0 100vmax var(-
   var notes={
     '3.1':[[93,27,'<b>Serve te</b> raccoglie solo ciò che chiede Giulia: handoff e chiamate perse, ognuno con la sua azione.'],[93,74,'Gli appuntamenti mostrano l’origine: <b>da Sara</b> in verde, spostati compresi.'],[97,8,'Stato di Sara e credito restano nell’header di ogni schermata.']],
     '7.0':[[93,22,'Lo stato di ogni canale è detto a parole: <b>Attivo</b>, <b>Collega</b>, spento.'],[93,70,'La regola resta visibile: su WhatsApp Sara scrive, le chiamate passano dal Telefono.']],
+    '13.1':[[93,26,'Le domande arrivano da sole, con quante volte sono state fatte.'],[93,50,'Giulia risponde una volta con parole sue: diventa un\'informazione per Sara.']],
+    '13.4':[[93,40,'Il servizio è diviso in fasi: occupato, posa, occupato.'],[93,56,'Durante la posa Sara può prenotare un servizio breve.']],
     '6.4':[[93,22,'Sara impara da prenotazioni e conversazioni: abitudini, operatore, orari.'],[93,52,'Un interruttore per cliente: spento, Sara non usa lo storico.'],[93,80,'Consensi con data e fonte; esporta o cancella in un tocco.']],
     '5.2':[[93,30,'Sara spiega al cliente perché passa la mano, senza lasciarlo in attesa.'],[93,79,'Suggerisce una risposta con uno slot davvero libero in agenda.'],[24,92,'<b>Passa a me</b>: Sara tace finché Giulia non la riattiva.']],
     '8.2':[[93,22,'Le informazioni si scrivono in italiano semplice, una voce alla volta.'],[93,72,'Le istruzioni esistono ma sono in sola lettura: generate, datate, aggiornate a ogni modifica.']],
