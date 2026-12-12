@@ -4,12 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Horizon Media</title>
+<meta name="claude:search" content="Sito di un'agenzia che gestisce Google Ads per call center Telco ed Energia. Si sceglie il budget in un simulatore e si vedono fee, lead e contratti in tre scenari, si prova un chatbot demo e si leggono servizi e prezzi. Landing page in verde acqua e corallo, simile al sito di un'agenzia di performance marketing.">
 <meta name="description" content="Gestione Google Ads per agenzie e call center Telco ed Energia. Campagne su keyword di brand, landing, chatbot. Costo per contratto da 70 a 100 €.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
+  color-scheme:light;
   /* Colori Horizon (dal logo): verde acqua #52a5a2, corallo #f2896a */
   --bg:#f6f9f9; --surface:#ffffff; --ink:#10292b; --text-2:#3a5355; --dim:#587073; --rule:#d6e2e2;
   --teal:#2b7c79; --on-teal:#ffffff; --brand:#52a5a2; --coral:#f2896a; --coral-d:#d4532c;
@@ -25,7 +27,7 @@ a{color:inherit}
 @media (min-width:760px){.wrap{padding:0 32px}}
 
 /* header */
-.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--rule)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--rule)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .mark{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:24px;letter-spacing:-.02em;color:var(--brand)}
 .mark svg{width:36px;height:36px}
@@ -304,6 +306,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <h2>Parliamo dei<br>tuoi numeri<span style="color:var(--coral)">.</span></h2>
     <p>Ti prepariamo una simulazione gratuita su lead e contratti per la tua offerta. Nessun impegno.</p>
     <a class="btn" href="mailto:info@horizonmedia.it?subject=Richiesta%20simulazione%20Google%20Ads">Richiedi la simulazione →</a>
+    <p style="font-family:var(--mono);font-size:15px;margin:20px 0 0">oppure scrivi a info@horizonmedia.it</p>
   </div>
 </section>
 </main>
