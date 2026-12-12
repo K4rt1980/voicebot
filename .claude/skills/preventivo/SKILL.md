@@ -27,13 +27,13 @@ Regole già dentro lo script:
 - Budget da 10.000 a 50.000 € al mese **per singolo account/dominio**. Più domini = più account, ognuno con la sua fee.
 - Fee: 15% a 10.000 €, scende in proporzione fino al 10% a 50.000 €. Se l'utente dice di usare gli scaglioni, cambia `MODO_FEE` nello script.
 - Tre scenari: Prudente (18 € a lead, 18%), Medio (17 €, 20%), Ottimo (17,50 €, 25%). Costo per contratto 70–100 € sul solo budget, **80–115 € fee inclusa**: nella proposta mostra sempre quello con la fee (`costo_contratto_con_fee`).
-- I numeri vengono dalle campagne **Telco** di Horizon come partner autorizzato Vodafone. Per l'Energia non ci sono ancora dati: proponi un primo mese di test e non presentare gli scenari come risultati Energia.
+- I numeri vengono dalle campagne **Telco** di Horizon. Per l'Energia non ci sono ancora dati: proponi un primo mese di test e non presentare gli scenari come risultati Energia.
 
 Se lo script segnala avvisi (budget sotto 10k o sopra 50k), riportali nella proposta.
 
 ## Posizionamento
 
-Horizon è l'alternativa all'acquisto di lead: i lead nascono sull'account Google del cliente, sono solo suoi, e il cliente vede ogni euro speso. Il cliente deve essere partner autorizzato dell'operatore (keyword di brand) e reggere circa 25–30 lead al giorno ogni 10.000 € di budget. Alla domanda "con la percentuale vi conviene farmi spendere di più" rispondi: il budget lo decide e lo paga il cliente a Google, il costo per contratto è mostrato con la fee inclusa, e senza vincoli il cliente si ferma quando vuole.
+Horizon è l'alternativa all'acquisto di lead: i lead nascono sull'account Google del cliente, sono solo suoi, e il cliente vede ogni euro speso. Il cliente deve reggere circa 25–30 lead al giorno ogni 10.000 € di budget. Alla domanda "con la percentuale vi conviene farmi spendere di più" rispondi: il budget lo decide e lo paga il cliente a Google, il costo per contratto è mostrato con la fee inclusa, e senza vincoli il cliente si ferma quando vuole.
 
 ## Cosa includere sempre
 
@@ -58,6 +58,8 @@ Horizon è l'alternativa all'acquisto di lead: i lead nascono sull'account Googl
 Scrivi la proposta in chat pronta da copiare. Se l'utente vuole un file da mandare, salvala in `preventivi/<cliente>-<aaaa-mm>.md`.
 
 ## Regole
+
+- Non scrivere mai "partner autorizzato" né citare accordi con operatori (Vodafone o altri), né per Horizon né per il cliente.
 
 - Mai promettere risultati garantiti.
 - Non citare nomi di altri clienti o dati dei loro account.
